@@ -7,6 +7,8 @@ Scenes are timed by spoken phrases, so they survive audio cleanup:
 Scene types and their fields:
   hook      tag, lines[[word, word*accent], ...] (accent words wrapped in *stars*), icon
   card      tag?, head, sub?, icon, side?[icon, icon], badge?   (illustration card)
+  any scene can add "footage": "broll/<clip>.webm" (+ "clip_start" secs) to play her real footage behind it
+  (prepare clips with tools/reel/prep_broll.sh); a card with footage and no icon is a full-screen footage shot
   stat      tag?, prefix?, value (number), suffix?, label, icon?   (animated counter)
   list      tag?, head, items[{"at": phrase, "text": "...", "icon": "..."}]   (progressive checklist)
   timeline  tag?, head, items[{"at": phrase, "date": "Fri 18 Dec", "text": "2nd Class", "accent": bool}]
@@ -51,6 +53,11 @@ for sc in cfg['scenes']:
     for k in ('icon',):
         if sc.get(k): sc[k + '_src'] = icon(sc[k])
     if sc.get('side'): sc['side_src'] = [icon(x) for x in sc['side']]
+    if sc.get('footage'):
+        import os
+        fp = os.path.abspath(sc['footage'])
+        if not os.path.exists(fp): sys.exit(f'footage not found: {fp}')
+        sc['footage_src'] = 'file://' + fp
     for it in sc.get('items', []) if isinstance(sc.get('items'), list) else []:
         if isinstance(it, dict):
             if it.get('at') is not None: it['t'] = when(it['at']) - 0.05
@@ -153,6 +160,8 @@ const stage=$('#stage'), bars=$('#bars');
 S.forEach((s,i)=>{
  bars.appendChild(el('div','bar','<i></i>'));
  const d=el('div','scene'); d.id='s'+i; stage.appendChild(d); s.el=d;
+ if(s.footage_src){const v=el('video','fv',null,'position:absolute;inset:0;width:100%;height:100%;object-fit:cover');v.muted=true;v.preload='auto';v.src=s.footage_src;d.appendChild(v);s.vid=v;
+   d.appendChild(el('div',null,null,'position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,20,39,.82) 0%,rgba(7,20,39,.35) 38%,rgba(7,20,39,.35) 62%,rgba(7,20,39,.9) 100%)'));}
  if(s.tag) d.appendChild(el('div','tag'+(s.tag_em?' em':''),s.tag));
  const top=s.tag?300:220;
  if(s.type==='hook'){
@@ -164,8 +173,8 @@ S.forEach((s,i)=>{
    if(s.badge){d.appendChild(el('div','badge',s.badge,`top:${top}px`));}
    const h=el('div','h',em(s.head),`top:${s.badge?top+140:top}px`); d.appendChild(h); s.h=h;
    if(s.sub){s.sb=el('div','sub',s.sub);d.appendChild(s.sb)}
-   d.appendChild(el('div','halo',null,'top:760px'));
-   const im=el('img','ill main',null,'top:820px');im.src=s.icon_src;d.appendChild(im);
+   if(s.icon_src){d.appendChild(el('div','halo',null,'top:760px'));
+   const im=el('img','ill main',null,'top:820px');im.src=s.icon_src;d.appendChild(im);}
    (s.side_src||[]).forEach((src,j)=>{const x=el('img','side',null,j?'left:800px;top:1180px':'left:110px;top:800px');x.src=src;d.appendChild(x)});
  } else if(s.type==='stat'){
    const h=el('div','lbl',em(s.label),'top:1180px');d.appendChild(h);
@@ -243,6 +252,10 @@ window.setT=function(t){
    html=ch.map((w,j)=>`<span class="${w.k?'k ':''}${j===on?'on':''}">${w.w}</span>`).join(' ');
    cap.style.transform=`scale(${0.88+0.12*back((t-st)/0.16)})`;break}}
  cap.innerHTML=html;
+ const waits=[];S.forEach(s=>{if(!s.vid)return;const on=parseFloat(s.el.style.opacity||0)>0;if(!on)return;
+   const dur=s.vid.duration||10, want=((s.clip_start||0)+Math.max(0,t-s.t))%Math.max(0.5,dur-0.05);
+   if(Math.abs(s.vid.currentTime-want)>0.001){waits.push(new Promise(r=>{const f=()=>{s.vid.removeEventListener('seeked',f);requestAnimationFrame(()=>r())};s.vid.addEventListener('seeked',f);setTimeout(r,1500)}));s.vid.currentTime=want}});
+ return Promise.all(waits);
 };
 setT(0);
 '''

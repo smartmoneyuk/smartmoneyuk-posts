@@ -1,16 +1,25 @@
-# Reel builder (reel05+ look)
+# Reel builder
 
-1. Script text (only the lines under "Script:") → `configs/videoNN.txt`
-2. `pip install --break-system-packages pocketsphinx` then
-   `python3 tools/reel/align.py audio/VideoNN.m4a tools/reel/configs/videoNN.txt /tmp/wNN.json`
-3. Write `configs/videoNN.json` (copy video19.json): bg colours (different from the previous reel),
-   one scene per script beat with its start time `t` taken from the word timings, heading/sub from the
-   on-screen text, Fluent emoji names from @iconify-json/fluent-emoji-flat. `duration` = audio length + ~0.2s.
-4. In a build dir: `npm i @iconify-json/fluent-emoji-flat @fontsource/montserrat @fontsource/poppins`
-   `python3 tools/reel/make_html.py configs/videoNN.json /tmp/wNN.json <build>/node_modules <build>/vNN.html`
-5. `node tools/reel/render.js <build>/vNN.html audio/VideoNN.m4a <duration> reels/reelNN_<topic>.mp4`
-   (needs Playwright + ffmpeg; ~40s for a 30s reel). Check a few frames before committing.
+## v2 (current, premium brand look: deep navy, white, emerald, gold)
+1. Clean the voice: `tools/reel/clean_audio.sh audio/VideoNN.m4a /tmp/vNNc.m4a`
+   (denoise, trims pauses over 0.45s to 0.25s, -14 LUFS). Always build from the cleaned file.
+2. Script lines she actually read → `configs/videoNN.txt`; align: `python3 tools/reel/align.py /tmp/vNNc.m4a configs/videoNN.txt /tmp/wNN.json`
+   (pip install --break-system-packages pocketsphinx). A WARNING about rough lines is OK, but check those frames.
+3. Write `configs/videoNN_v2.json` (examples: video19_v2, video08_v2, video09_v2, video12_v2). Scenes are timed by spoken
+   phrases ("at"), so pick 5-8 scenes that change every 3-6 seconds. Scene types: hook, card, stat (animated counter),
+   list, timeline, compare, eligibility (ONLY IF ELIGIBLE / FOR EVERYONE / DEPENDS / DISCOUNT chips), source (official
+   site name as text, never a logo), cta. "keywords" are highlighted gold in the captions. Real footage: any scene can
+   add "footage": "broll/<clip>.webm" (see broll/README.md and broll/INDEX.md if present).
+   Never use the money-bag icon (it shows a $ sign); use pound-banknote or coin.
+4. In a build dir: `npm i @iconify-json/fluent-emoji-flat @fontsource/montserrat @fontsource/poppins`, then
+   `python3 tools/reel/make_html2.py configs/videoNN_v2.json /tmp/wNN.json <build>/node_modules <build>/vNN.html <build>/cNN.html`
+5. `node tools/reel/render.js <build>/vNN.html /tmp/vNNc.m4a <duration> reels/reelNN_<topic>_v2.mp4`
+   Cover: screenshot cNN.html (1080x1920) → `covers/reelNN_cover.jpg` (JPEG), pass as cover_url.
+6. QC before committing: look at 6+ frames (no overflowing or overlapping text, captions in sync, every figure matches the
+   official source, eligibility shown honestly).
 
-Note: configs/videoNN.txt must match what she actually said. Video 16 skips "You don't need to apply." and Video 27 skips "and it covers you from your seventy-fifth birthday" in the recordings, so leave those out of on-screen text too.
+## v1 (old look) — make_html.py, configs/videoNN.json. Kept for reference only.
 
-If align.py prints a WARNING about rough lines, the reel is still usable: those lines are timed by length within their stretch of audio. Check a frame or two in them. Known rough lines: V16 (2-4), V40 (5-6), V42 (5), V44 (1-2), V46 (2-4), V48 (4, 6).
+Recordings that differ from the script: Video 16 skips "You don't need to apply.", Video 27 skips "and it covers you from
+your seventy-fifth birthday". Known rough alignment lines: V16 (2-4), V40 (5-6), V42 (5), V44 (1-2), V46 (2-4), V48 (4, 6).
+Video 12 says "or on a low income" (true for Scotland only), so its on-screen eligibility scene shows the England & Wales rules.
