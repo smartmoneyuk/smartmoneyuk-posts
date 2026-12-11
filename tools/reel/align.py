@@ -12,7 +12,8 @@ from pocketsphinx import Decoder
 SPOKEN = {'2002': 'two thousand and two', '2011': 'twenty eleven', '2022': 'twenty twenty two',
           '2026': 'twenty twenty six', '2027': 'twenty twenty seven', 'turn2us': 'turn to us',
           'entitledto': 'entitled to', 'ofgem': 'of gem', 'hmrc': 'h m r c', 'ns&i': 'n s and i',
-          'nhs': 'n h s', 'isa': 'eye sa', 'ppc': 'p p c', 'uk': 'u k', 'gov': 'gov'}
+          'nhs': 'n h s', 'isa': 'eye sa', 'ppc': 'p p c', 'uk': 'u k', 'gov': 'gov', '75': 'seventy five', 'esa': 'e s a', 'gp': 'g p',
+          'dwp': 'd w p'}
 
 audio, script, out = sys.argv[1:4]
 text = open(script).read()
@@ -28,7 +29,7 @@ def known(w):
 
 def spell(part):
     if known(part): return [part]
-    if part in SPOKEN: return SPOKEN[part].split()
+    if part in SPOKEN and all(known(x) for x in SPOKEN[part].split()): return SPOKEN[part].split()
     if part.endswith("'s") and known(part[:-2]): return [part[:-2]]  # possessive: close enough
     for k in range(2, len(part) - 1):  # compound of two known words, e.g. payslips
         if known(part[:k]) and known(part[k:]): return [part[:k], part[k:]]
@@ -63,24 +64,64 @@ segs = run(pcm, tokens)
 if segs is None:
     # fallback: cut the audio at its longest pauses, one piece per script line, align line by line
     lines = [l for l in text.splitlines() if l.strip()]
-    sd = subprocess.run(['ffmpeg', '-i', audio, '-af', 'silencedetect=noise=-35dB:d=0.25', '-f', 'null', '-'],
+    sd = subprocess.run(['ffmpeg', '-i', audio, '-af', 'silencedetect=noise=-35dB:d=0.12', '-f', 'null', '-'],
                         capture_output=True, text=True).stderr
     st = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', sd)]
     en = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', sd)]
-    gaps = [(e - s, (s + e) / 2) for s, e in zip(st, en) if s > 0.3 and e < len(pcm) / 32000 - 0.3]
-    cuts = sorted(m for _, m in sorted(gaps, reverse=True)[:len(lines) - 1])
-    if len(cuts) != len(lines) - 1:
-        sys.exit('alignment failed: the recording does not match the script closely enough')
-    bounds = [0.0] + cuts + [len(pcm) / 32000]
-    segs, tokens, owner, base = [], [], [], 0
-    for li, line in enumerate(lines):
-        lw = re.findall(r"[A-Za-z0-9£%&']+(?:[-'][A-Za-z0-9]+)*", line)
-        tk, ow = tokenize(lw, base); base += len(lw)
-        a, b = bounds[li], bounds[li + 1]
-        sg = run(pcm[int(a * 16000) * 2:int(b * 16000) * 2], tk)
-        if sg is None:
-            sys.exit(f'alignment failed on line {li + 1}: "{line[:60]}" doesn\'t match the recording')
-        segs += [(s + a, e + a) for s, e in sg]; tokens += tk; owner += ow
+    total = len(pcm) / 32000
+    gaps = [(e - s, (s + e) / 2) for s, e in zip(st, en) if s > 0.3 and e < total - 0.3]
+    speech0 = en[0] if en and st and st[0] < 0.05 else 0.0
+    speech1 = st[-1] if st and st[-1] > total - 3 else total
+    n = len(lines)
+    def by_length():
+        return sorted(m for _, m in sorted(gaps, reverse=True)[:n - 1])
+    def by_position():
+        L = [len(l) for l in lines]; cum, out, used = 0, [], set()
+        for k in range(n - 1):
+            cum += L[k]; want = speech0 + (speech1 - speech0) * cum / sum(L)
+            cand = [g for g in gaps if g[1] not in used and (not out or g[1] > out[-1])]
+            if not cand: return []
+            g = min(cand, key=lambda g: abs(g[1] - want) - 0.8 * g[0]); out.append(g[1]); used.add(g[1])
+        return out
+    rough = []
+    def try_cuts(cuts, strict=True):
+        if len(cuts) != n - 1: return None
+        rough.clear()
+        bounds = [0.0] + cuts + [total]
+        S, T, O, base = [], [], [], 0
+        for li, line in enumerate(lines):
+            lw = re.findall(r"[A-Za-z0-9£%&']+(?:[-'][A-Za-z0-9]+)*", line)
+            tk, ow = tokenize(lw, base); base += len(lw)
+            a, b = bounds[li], bounds[li + 1]
+            sg = run(pcm[int(a * 16000) * 2:int(b * 16000) * 2], tk)
+            if sg is None:
+                if strict: return li
+                # spread this line's words over its stretch of audio, by length
+                inner = [g for g in gaps if a < g[1] < b]
+                a2 = a + 0.15; b2 = b - 0.15
+                L = [len(x) + 2 for x in lw]; tot = sum(L); t = a2
+                for x, ln in zip(lw, L):
+                    d = (b2 - a2) * ln / tot
+                    for _ in tokenize([x], 0)[0] or ['']:
+                        pass
+                    k = len(tokenize([x], 0)[0])
+                    for j in range(k):
+                        S.append((t + d * j / k, t + d * (j + 1) / k))
+                    t += d
+                T += tk; O += ow; rough.append(li + 1)
+                continue
+            S += [(s + a, e + a) for s, e in sg]; T += tk; O += ow
+        return S, T, O
+    res1 = try_cuts(by_length())
+    if not isinstance(res1, tuple):
+        res2 = try_cuts(by_position())
+        if not isinstance(res2, tuple):
+            res2 = try_cuts(by_position() if len(by_position()) == n - 1 else by_length(), strict=False)
+            if not isinstance(res2, tuple):
+                sys.exit('alignment failed: the recording does not match the script closely enough')
+            print(f'WARNING: line(s) {rough} did not match the recording exactly; their captions are timed roughly. Check those frames.')
+        res1 = res2
+    segs, tokens, owner = res1
     print('aligned line by line')
 
 times = {}

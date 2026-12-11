@@ -10,3 +10,5 @@
    `python3 tools/reel/make_html.py configs/videoNN.json /tmp/wNN.json <build>/node_modules <build>/vNN.html`
 5. `node tools/reel/render.js <build>/vNN.html audio/VideoNN.m4a <duration> reels/reelNN_<topic>.mp4`
    (needs Playwright + ffmpeg; ~40s for a 30s reel). Check a few frames before committing.
+
+Note: configs/videoNN.txt must match what she actually said. Video 16 skips "You don't need to apply." and Video 27 skips "and it covers you from your seventy-fifth birthday" in the recordings, so leave those out of on-screen text too.
