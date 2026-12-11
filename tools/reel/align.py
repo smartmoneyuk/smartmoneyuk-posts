@@ -13,7 +13,9 @@ SPOKEN = {'2002': 'two thousand and two', '2011': 'twenty eleven', '2022': 'twen
           '2026': 'twenty twenty six', '2027': 'twenty twenty seven', 'turn2us': 'turn to us',
           'entitledto': 'entitled to', 'ofgem': 'of gem', 'hmrc': 'h m r c', 'ns&i': 'n s and i',
           'nhs': 'n h s', 'isa': 'eye sa', 'ppc': 'p p c', 'uk': 'u k', 'gov': 'gov', '75': 'seventy five', 'esa': 'e s a', 'gp': 'g p',
-          'dwp': 'd w p'}
+          'dwp': 'd w p',
+          'mot': 'm o t', 'chilli': 'chili', '1991': 'nineteen ninety one', '2003': 'two thousand and three',
+          'ghic': 'gick', 'vinted': 'vin ted', 'ebay': 'e bay'}
 
 audio, script, out = sys.argv[1:4]
 text = open(script).read()
@@ -112,15 +114,54 @@ if segs is None:
                 continue
             S += [(s + a, e + a) for s, e in sg]; T += tk; O += ow
         return S, T, O
-    res1 = try_cuts(by_length())
-    if not isinstance(res1, tuple):
-        res2 = try_cuts(by_position())
-        if not isinstance(res2, tuple):
-            res2 = try_cuts(by_position() if len(by_position()) == n - 1 else by_length(), strict=False)
-            if not isinstance(res2, tuple):
-                sys.exit('alignment failed: the recording does not match the script closely enough')
-            print(f'WARNING: line(s) {rough} did not match the recording exactly; their captions are timed roughly. Check those frames.')
-        res1 = res2
+    def greedy():
+        # walk through the lines in order; for each, try the pauses nearest its expected end
+        rate = (speech1 - speech0) / sum(len(l) for l in lines)
+        S, T, O, base, start = [], [], [], 0, 0.0
+        rough.clear()
+        for li, line in enumerate(lines):
+            lw = re.findall(r"[A-Za-z0-9£%&']+(?:[-'][A-Za-z0-9]+)*", line)
+            tk, ow = tokenize(lw, base); base += len(lw)
+            want = max(start, speech0) + rate * len(line)
+            if li == n - 1:
+                cands = [total]
+            else:
+                later = [g[1] for g in gaps if g[1] > start + 0.5]
+                cands = sorted(later, key=lambda m: abs(m - want))[:8] or [min(max(want, start + 1.0), total)]
+            hit = None
+            for end in cands:
+                if end - start < 0.3: continue
+                sg = run(pcm[int(start * 16000) * 2:int(end * 16000) * 2], tk)
+                if sg is not None:
+                    hit = (end, sg); break
+            if hit:
+                end, sg = hit
+                S += [(x + start, y + start) for x, y in sg]
+            else:
+                end = cands[0]
+                a2, b2 = start + 0.15, end - 0.15
+                L = [len(x) + 2 for x in lw]; tot = sum(L); t = a2
+                for x, ln in zip(lw, L):
+                    d = (b2 - a2) * ln / tot; k = len(tokenize([x], 0)[0])
+                    for j in range(k):
+                        S.append((t + d * j / k, t + d * (j + 1) / k))
+                    t += d
+                rough.append(li + 1)
+            T += tk; O += ow; start = end
+        return S, T, O
+    best = None
+    for name, fn in (('length', lambda: try_cuts(by_length(), strict=False)),
+                     ('position', lambda: try_cuts(by_position(), strict=False)),
+                     ('greedy', greedy)):
+        r = fn()
+        if isinstance(r, tuple) and (best is None or len(rough) < len(best[1])):
+            best = (r, list(rough))
+        if best and not best[1]: break
+    if best is None:
+        sys.exit('alignment failed: the recording does not match the script closely enough')
+    res1, rough_lines = best
+    if rough_lines:
+        print(f'WARNING: line(s) {rough_lines} did not match the recording exactly; their captions are timed roughly. Check those frames.')
     segs, tokens, owner = res1
     print('aligned line by line')
 
