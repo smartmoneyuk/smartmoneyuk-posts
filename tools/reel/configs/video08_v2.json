@@ -1,0 +1,13 @@
+{"title": "Check *this code* on your payslip", "cover_tag": "TAX CODE CHECK", "cover_sub": "It could mean you're paying too much tax", "cover_icon": "receipt", "accent": "gold", "duration": 34.4,
+ "keywords": ["payslip", "too much tax", "tax code", "1257l", "personal allowance", "new job", "hmrc app", "gov.uk", "get it sorted"],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "CHECK YOUR PAYSLIP", "lines": ["Check this", "*code*", "on your", "payslip"], "icon": "receipt"},
+  {"at": "it's your tax code", "type": "card", "tag": "YOUR TAX CODE", "head": "One job? Most people: *1257L*", "sub": "Find it on your payslip", "icon": "page-facing-up", "side": ["magnifying-glass-tilted-left", "pound-banknote"]},
+  {"at": "that's because", "type": "stat", "tag": "PERSONAL ALLOWANCE", "prefix": "£", "value": 12570, "label": "Most people earn this a year *tax-free*", "icon": "pound-banknote", "count_secs": 1.6},
+  {"at": "if your code looks different", "type": "list", "head": "Check it *if*", "items": [
+     {"at": "if your code looks different", "text": "Your code looks *different*", "icon": "warning"},
+     {"at": "new job", "text": "You've started a *new job*", "icon": "briefcase"}]},
+  {"at": "check it in the", "type": "source", "head": "Check it *free*", "sources": ["HMRC app", "gov.uk"], "note": "Official HMRC services only"},
+  {"at": "if it's wrong", "type": "card", "tag": "DON'T IGNORE IT", "head": "Wrong code? You could pay *too much tax*", "sub": "Get it sorted with HMRC", "icon": "money-with-wings", "side": ["warning", "check-mark-button"]},
+  {"at": "save this", "type": "cta", "head": "Check it *this week*", "items": ["Save this", "Share with a friend", "Follow @smartmoneyuk_"]}
+ ]}

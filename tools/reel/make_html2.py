@@ -202,7 +202,7 @@ S.forEach((s,i)=>{
  }
 });
 let laid=false;
-window.layout=function(){S.forEach(s=>{if(s.h&&s.sb){s.sb.style.top=(s.h.offsetTop+s.h.offsetHeight+24)+'px'}
+window.layout=function(){document.querySelectorAll('.hk').forEach(h=>{let fs=124;h.style.fontSize=fs+'px';while(h.scrollWidth>h.clientWidth+2&&fs>70){fs-=4;h.style.fontSize=fs+'px'}});S.forEach(s=>{if(s.h&&s.sb){s.sb.style.top=(s.h.offsetTop+s.h.offsetHeight+24)+'px'}
  s.el.querySelectorAll('.h').forEach(h=>{let fs=88;h.style.fontSize=fs+'px';while(h.offsetHeight>2*fs*1.04+4&&fs>60){fs-=4;h.style.fontSize=fs+'px'}});
  if(s.h&&s.sb){s.sb.style.top=(s.h.offsetTop+s.h.offsetHeight+24)+'px'}});laid=true};
 function cam(t){ // slow drift of the background
@@ -261,11 +261,14 @@ print('wrote', out)
 if cover_out:
     cv = icon(cfg.get('cover_icon') or cfg['scenes'][0].get('icon') or 'coin')
     title = re.sub(r"\*(.+?)\*", r'<span style="color:#F5C542">\1</span>', cfg['title'])
+    longest = max(len(w) for w in re.sub(r"[*]", "", cfg['title']).split())
+    fs = int(min(150, 940 / (longest * 0.72)))
     extra = f'''<style>#bars,#cap{{display:none}}</style>
-<div style="position:absolute;left:70px;right:70px;top:300px">
- <div class="tag" style="position:static;display:inline-block">{cfg.get('cover_tag','MONEY-SAVING TIP')}</div>
- <div style="font:900 150px/0.98 M;text-transform:uppercase;letter-spacing:-3px;margin-top:40px" class="hk2">{title}</div>
- <div style="font:600 52px/1.3 P;color:rgba(255,255,255,.75);margin-top:36px">{cfg.get('cover_sub','')}</div></div>
-<div class="halo" style="top:1080px"></div><img src="{cv}" style="position:absolute;left:50%;margin-left:-260px;top:1140px;width:520px;height:520px">'''
+<div style="position:absolute;left:70px;right:70px;top:300px;bottom:120px;display:flex;flex-direction:column">
+ <div><div class="tag" style="position:static;display:inline-block">{cfg.get('cover_tag','MONEY-SAVING TIP')}</div></div>
+ <div style="font:900 {fs}px/0.98 M;text-transform:uppercase;letter-spacing:-3px;margin-top:40px">{title}</div>
+ <div style="font:600 52px/1.3 P;color:rgba(255,255,255,.75);margin-top:36px">{cfg.get('cover_sub','')}</div>
+ <div style="flex:1;position:relative;min-height:360px"><div style="position:absolute;left:50%;top:50%;width:620px;height:620px;margin:-310px 0 0 -310px;border-radius:50%;background:radial-gradient(circle,rgba(16,185,129,.35),rgba(16,185,129,0) 65%)"></div>
+  <img src="{cv}" style="position:absolute;left:50%;top:50%;width:440px;height:440px;margin:-220px 0 0 -220px"></div></div>'''
     open(cover_out, 'w').write(page(extra, script=False))
     print('wrote', cover_out)

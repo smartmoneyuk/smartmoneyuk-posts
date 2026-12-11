@@ -15,7 +15,7 @@ SPOKEN = {'2002': 'two thousand and two', '2011': 'twenty eleven', '2022': 'twen
           'nhs': 'n h s', 'isa': 'eye sa', 'ppc': 'p p c', 'uk': 'u k', 'gov': 'gov', '75': 'seventy five', 'esa': 'e s a', 'gp': 'g p',
           'dwp': 'd w p',
           'mot': 'm o t', 'chilli': 'chili', '1991': 'nineteen ninety one', '2003': 'two thousand and three',
-          'ghic': 'gick', 'vinted': 'vin ted', 'ebay': 'e bay'}
+          'ghic': 'gick', '1257l': 'twelve fifty seven l', 'vinted': 'vin ted', 'ebay': 'e bay'}
 
 audio, script, out = sys.argv[1:4]
 text = open(script).read()

@@ -1,0 +1,10 @@
+{"title": "Paying for *prescriptions*?", "cover_tag": "NHS MONEY TIP", "cover_sub": "You could be paying too much in England", "cover_icon": "pill", "accent": "emerald", "duration": 30.6,
+ "keywords": ["prescriptions", "paying too much", "prescription prepayment certificate", "ppc", "one fixed price", "all your nhs prescriptions", "three-month", "twelve-month", "free", "nhs website"],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "NHS PRESCRIPTIONS", "lines": ["Paying for", "*prescriptions*?", "Read this"], "icon": "pill"},
+  {"at": "there's something called", "type": "card", "tag": "MONEY-SAVING TIP", "head": "Prescription *Prepayment* Certificate", "sub": "One fixed price covers all your NHS prescriptions", "icon": "page-facing-up", "side": ["pill", "check-mark-button"]},
+  {"at": "there's a three-month", "type": "compare", "head": "Two *options*", "left": {"label": "PPC", "value": "3", "note": "months"}, "right": {"label": "PPC", "value": "12", "note": "months"}, "at_right": "twelve-month"},
+  {"at": "if you get regular", "type": "card", "head": "Regular prescriptions? *Save* over the year", "icon": "pound-banknote", "side": ["spiral-calendar", "coin"]},
+  {"at": "and some people", "type": "eligibility", "head": "Check if yours are *free*", "chips": [{"text": "Some people get them *free*", "kind": "eligible"}, {"text": "Prescription charges: England", "kind": "depends"}], "note": "Check the NHS website before you buy a PPC"},
+  {"at": "share this", "type": "cta", "head": "Know someone who *needs* this?", "items": ["Share this", "Save for later", "Follow @smartmoneyuk_"]}
+ ]}

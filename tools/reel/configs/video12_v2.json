@@ -1,0 +1,10 @@
+{"title": "*£150* off your electricity bill?", "cover_tag": "WARM HOME DISCOUNT", "cover_sub": "Check if your household gets it this winter", "cover_icon": "high-voltage", "accent": "gold", "duration": 32.4,
+ "keywords": ["hundred and fifty pounds", "electricity bill", "warm home discount", "one-off discount", "cash", "certain benefits", "pension credit", "automatically", "gov.uk"],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "ENERGY BILLS", "lines": ["*£150* off", "your", "electricity", "bill?"], "icon": "high-voltage"},
+  {"at": "it's called the warm", "type": "stat", "tag": "WARM HOME DISCOUNT", "prefix": "£", "value": 150, "label": "One-off, off your *electricity bill*. Not cash.", "icon": "house"},
+  {"at": "it's for households", "type": "eligibility", "head": "Who *gets* it?", "chips": [{"text": "Universal Credit, *Pension Credit* + others", "kind": "eligible"}, {"text": "Scotland has its own rules", "kind": "depends"}], "note": "England & Wales: certain means-tested benefits. Not in Northern Ireland."},
+  {"at": "most people get it", "type": "card", "tag": "GOOD NEWS", "head": "Usually *automatic*", "sub": "If you're eligible, it goes on your bill", "icon": "check-mark-button", "side": ["light-bulb", "high-voltage"]},
+  {"at": "not sure", "type": "source", "head": "Not sure? *Check*", "sources": ["gov.uk: Warm Home Discount"], "note": "Search \"Warm Home Discount\""},
+  {"at": "share this", "type": "cta", "head": "Could it be *them*?", "items": ["Share this", "Save for later", "Follow @smartmoneyuk_"]}
+ ]}
