@@ -1,0 +1,102 @@
+{
+ "title": "Christmas post *deadlines* 2026",
+ "cover_tag": "DON'T MISS THESE",
+ "cover_sub": "Royal Mail's last recommended posting dates",
+ "cover_icon": "wrapped-gift",
+ "accent": "emerald",
+ "keywords": [
+  "christmas",
+  "arrive late",
+  "royal mail's",
+  "last recommended",
+  "second class",
+  "first class",
+  "special delivery guaranteed",
+  "last chance",
+  "post early",
+  "faster delivery",
+  "royal mail website",
+  "set a reminder"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "CHRISTMAS POST",
+   "lines": [
+    "Miss these",
+    "*dates*?",
+    "Gifts arrive",
+    "*late*"
+   ],
+   "icon": "wrapped-gift"
+  },
+  {
+   "at": "these are royal mail's",
+   "type": "card",
+   "tag": "OFFICIAL DATES",
+   "head": "Royal Mail's *last* posting dates",
+   "sub": "Their recommended last dates for UK Christmas post",
+   "icon": "postbox",
+   "side": [
+    "spiral-calendar",
+    "envelope"
+   ]
+  },
+  {
+   "at": "second class",
+   "type": "timeline",
+   "head": "Post *by*",
+   "items": [
+    {
+     "at": "second class",
+     "date": "Fri 18 Dec",
+     "text": "2nd Class"
+    },
+    {
+     "at": "first class",
+     "date": "Mon 21 Dec",
+     "text": "1st Class"
+    },
+    {
+     "at": "special delivery",
+     "date": "Wed 23 Dec",
+     "text": "Special Delivery Guaranteed: last chance",
+     "accent": true
+    }
+   ]
+  },
+  {
+   "at": "post early",
+   "type": "card",
+   "tag": "MONEY-SAVING TIP",
+   "head": "Post *early*, skip the extra cost",
+   "sub": "No need to pay for faster delivery",
+   "icon": "pound-banknote",
+   "side": [
+    "delivery-truck",
+    "alarm-clock"
+   ]
+  },
+  {
+   "at": "dates can change",
+   "type": "source",
+   "head": "Dates can *change*",
+   "sources": [
+    "royalmail.com"
+   ],
+   "note": "Check the Royal Mail website before you post"
+  },
+  {
+   "at": "save this",
+   "type": "cta",
+   "head": "Don't *miss* it",
+   "items": [
+    "Save this",
+    "Share with family",
+    "Follow @smartmoneyuk_"
+   ]
+  }
+ ],
+ "duration": 26.9
+}
