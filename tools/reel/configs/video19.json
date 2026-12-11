@@ -1,0 +1,11 @@
+{"bg": "#e5383b", "bg2": "#b81d24", "ink": "#ffffff", "accent": "#ffd23f", "badge_ink": "#1d1d1f", "cap_accent": "#ffd23f",
+ "duration": 27.8,
+ "scenes": [
+  {"t": 0, "head": "Christmas post deadlines", "sub": "Miss these and they'll arrive late", "main": "wrapped-gift", "left": "envelope", "right": "christmas-tree"},
+  {"t": 4.25, "head": "Last posting dates", "sub": "Royal Mail's recommended dates", "main": "postbox", "left": "spiral-calendar", "right": "snowflake"},
+  {"t": 7.85, "badge": "1", "head": "2nd Class: Fri 18 Dec", "sub": "Second class post", "main": "envelope-with-arrow", "left": "tear-off-calendar", "right": "wrapped-gift"},
+  {"t": 10.5, "badge": "2", "head": "1st Class: Mon 21 Dec", "sub": "First class post", "main": "incoming-envelope", "left": "delivery-truck", "right": "star"},
+  {"t": 12.7, "badge": "3", "head": "Special Delivery: Wed 23 Dec", "sub": "Guaranteed. Your last chance", "main": "alarm-clock", "left": "package", "right": "warning"},
+  {"t": 17.3, "head": "Post early, pay less", "sub": "Dates can change: check royalmail.com", "main": "pound-banknote", "left": "magnifying-glass-tilted-left", "right": "mobile-phone"},
+  {"t": 22.85, "head": "Save this + set a reminder", "sub": "Follow @smartmoneyuk_", "main": "bell", "left": "bookmark", "right": "sparkles"}
+ ]}
