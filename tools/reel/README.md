@@ -10,7 +10,7 @@
    list, timeline, compare, eligibility (ONLY IF ELIGIBLE / FOR EVERYONE / DEPENDS / DISCOUNT chips), source (official
    site name as text, never a logo), cta. "keywords" are highlighted gold in the captions. Real footage: any scene can
    add "footage": "broll/<clip>.webm" (see broll/README.md and broll/INDEX.md if present).
-   Never use the money-bag icon (it shows a $ sign); use pound-banknote or coin.
+   Never use the money-bag or bank icons (they show a $ sign); use pound-banknote or coin.
 4. In a build dir: `npm i @iconify-json/fluent-emoji-flat @fontsource/montserrat @fontsource/poppins`, then
    `python3 tools/reel/make_html2.py configs/videoNN_v2.json /tmp/wNN.json <build>/node_modules <build>/vNN.html <build>/cNN.html`
 5. `node tools/reel/render.js <build>/vNN.html /tmp/vNNc.m4a <duration> reels/reelNN_<topic>_v2.mp4`
@@ -20,6 +20,7 @@
 
 ## v1 (old look) — make_html.py, configs/videoNN.json. Kept for reference only.
 
-Recordings that differ from the script: Video 16 skips "You don't need to apply.", Video 27 skips "and it covers you from
-your seventy-fifth birthday". Known rough alignment lines: V16 (2-4), V40 (5-6), V42 (5), V44 (1-2), V46 (2-4), V48 (4, 6).
+Recordings that differ from the script: Video 16 does say "You don't need to apply." and ends with extra words after "for more"
+(left uncaptioned, unclear), Video 27 skips "and it covers you from
+your seventy-fifth birthday". Known rough alignment lines: V16 (3-4, hand-timed from sub-segment alignment in video16_words.json), V40 (5-6), V42 (5), V44 (1-2), V46 (2-4), V48 (4, 6).
 Video 12 says "or on a low income" (true for Scotland only), so its on-screen eligibility scene shows the England & Wales rules.

@@ -112,6 +112,7 @@ body{{color:var(--ink);font-family:P;position:relative}}
 .tag.em{{background:var(--em);color:#fff}}
 .h{{position:absolute;left:60px;right:60px;font:900 88px/1.02 M;text-transform:uppercase;letter-spacing:-1px}}
 .h em,.hk em{{font-style:normal;color:var(--acc)}}
+.lbl em,.chip em,.li em{{font-style:normal;color:var(--gold)}}
 .sub{{position:absolute;left:62px;right:60px;font:500 44px/1.3 P;color:var(--soft)}}
 .card{{position:absolute;left:90px;right:90px;border-radius:44px;background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:2px solid rgba(255,255,255,.14);box-shadow:0 40px 80px rgba(0,0,0,.35)}}
 .ill{{position:absolute;left:50%;width:520px;height:520px;margin-left:-260px}}

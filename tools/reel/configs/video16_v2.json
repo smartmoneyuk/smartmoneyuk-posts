@@ -1,0 +1,13 @@
+{"title": "*£25* when it's freezing?", "cover_tag": "COLD WEATHER PAYMENT", "cover_sub": "Who gets it this winter, and how", "cover_icon": "snowflake", "accent": "emerald", "duration": 38.9,
+ "keywords": ["£25", "freezing", "cold weather payment", "seven days", "zero degrees or below", "first of november", "thirty-first of march", "pension credit", "universal credit", "don't need to apply", "automatically", "scotland", "winter heating payment", "gov.uk"],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "WINTER MONEY HELP", "lines": ["Freezing?", "Some people", "get *£25*"], "icon": "cold-face"},
+  {"at": "it's called a", "type": "stat", "tag": "COLD WEATHER PAYMENT", "prefix": "£", "value": 25, "label": "For each 7 days of very cold weather, *if you're eligible*", "icon": "snowflake"},
+  {"at": "where the average", "type": "stat", "tag": "THE TRIGGER", "value": 0, "suffix": "°C", "label": "or below on average, recorded or forecast for 7 days in a row", "icon": "thermometer"},
+  {"at": "it runs from", "type": "timeline", "head": "This *winter*", "items": [{"at": "it runs from", "date": "1 Nov 2026", "text": "Scheme starts"}, {"at": "to the thirty-first", "date": "31 Mar 2027", "text": "Scheme ends", "accent": true}]},
+  {"at": "it's for people", "type": "eligibility", "head": "Who can *get* it?", "chips": [{"at": "like pension credit", "text": "Pension Credit", "kind": "eligible"}, {"at": "some people on universal", "text": "Universal Credit", "kind": "depends"}], "note": "On UC? Usually only if you're not working and have a health condition or a child under 5, or you have a disabled child. Other benefits can count too."},
+  {"at": "you don't need", "type": "card", "tag": "NO FORM TO FILL IN", "head": "Paid *automatically*", "sub": "Usually within 14 working days of the cold spell", "icon": "check-mark-button", "side": ["spiral-calendar", "pound-banknote"]},
+  {"at": "it doesn't run", "type": "eligibility", "head": "In *Scotland*? It's different", "chips": [{"text": "Scotland: *Winter Heating Payment*"}, {"text": "Elsewhere in UK: *£25* payment"}], "note": "Scotland's is paid once a year, whatever the weather, if you're eligible."},
+  {"at": "search cold weather", "type": "source", "head": "*Check* your area", "sources": ["gov.uk", "nidirect.gov.uk"], "note": "Search \"Cold Weather Payment\". Use nidirect if you live in Northern Ireland."},
+  {"at": "share this", "type": "cta", "head": "Know someone who's *cold*?", "items": ["Share this", "Save for later", "Follow @smartmoneyuk_"]}
+ ]}
