@@ -1,0 +1,11 @@
+{"title": "Tax return late? That's *£100*", "cover_tag": "SELF ASSESSMENT", "cover_sub": "Online deadline: 31 January 2027", "cover_icon": "alarm-clock", "accent": "gold", "duration": 28.9,
+ "keywords": ["tax return", "hundred pounds", "hmrc", "self assessment", "online deadline", "thirty-first of january", "one hundred pound penalty", "three months late", "ten pounds a day", "nine hundred pounds", "gov", "this month", "reminder"],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "TAX RETURN DEADLINE", "lines": ["Miss this", "date? It's", "*£100*"], "icon": "alarm-clock"},
+  {"at": "if you need to", "type": "eligibility", "tag": "SELF ASSESSMENT", "head": "Not *everyone* has to send one", "list_top": 620, "chips": [{"text": "Sole trader earning over *£1,000*"}, {"text": "Untaxed income, like *rent*"}], "note": "These are common examples. Not sure if you need to? Use the checker on gov.uk."},
+  {"at": "the online deadline", "type": "timeline", "tag": "2025 TO 2026 TAX YEAR", "head": "The date to *save*", "items": [{"at": "the online deadline", "date": "31 Oct 2026", "text": "Paper returns (now passed)"}, {"at": "thirty-first of", "date": "31 Jan 2027", "text": "Online returns, by 11:59pm", "accent": true}]},
+  {"at": "miss it and", "type": "stat", "tag": "MISS THE DEADLINE", "prefix": "£", "value": 100, "label": "Late filing penalty, *straight away*", "icon": "warning"},
+  {"at": "if it's three", "type": "compare", "tag": "3 MONTHS LATE", "head": "It keeps *growing*", "left": {"label": "Every day", "value": "£10", "note": "a day, after 3 months"}, "right": {"label": "Up to", "value": "£900", "note": "on top of the first £100"}, "at_right": "up to nine"},
+  {"at": "don't leave it", "type": "list", "tag": "WHAT TO DO", "head": "Beat the *rush*", "items": [{"at": "don't leave it", "text": "Don't leave it to the last week", "icon": "hourglass-not-done"}, {"at": "sign in on", "text": "Sign in on *gov.uk*", "icon": "laptop"}, {"at": "start it this", "text": "Start it *this month*", "icon": "spiral-calendar"}]},
+  {"at": "save this", "type": "cta", "head": "Set a *reminder* now", "items": ["Save this", "Share with a friend", "Follow @smartmoneyuk_"]}
+ ]}
