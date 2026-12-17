@@ -1,0 +1,11 @@
+{"title": "Free *£10* before Christmas?", "cover_tag": "CHRISTMAS BONUS", "cover_sub": "Only for people on certain benefits", "cover_icon": "wrapped-gift", "accent": "gold", "duration": 30.3,
+ "keywords": ["bank account", "ten pounds", "christmas bonus", "tax-free", "state pension", "pension credit", "attendance allowance", "carer's allowance", "pip", "don't need to claim", "automatically", "bank statement", "DWP XB", "grandparents"],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "CHECK YOUR BANK ACCOUNT", "lines": ["Some get a", "free *£10*", "before", "Christmas"], "icon": "wrapped-gift"},
+  {"at": "it's called the christmas", "type": "stat", "tag": "FROM THE GOVERNMENT", "prefix": "£", "value": 10, "label": "Christmas Bonus: one-off and *tax-free*", "icon": "christmas-tree"},
+  {"at": "you get it if", "type": "card", "tag": "ONLY IF ELIGIBLE", "head": "Not for *everyone*", "sub": "You need a qualifying benefit, normally in the first full week of December. Universal Credit on its own doesn't count.", "icon": "spiral-calendar"},
+  {"at": "the state pension", "type": "list", "tag": "SOME THAT COUNT. FULL LIST ON GOV.UK", "head": "Do you get *one*?", "items": [{"at": "state pension", "text": "State Pension", "icon": "older-person"}, {"at": "pension credit", "text": "Pension Credit *(guarantee part)*", "icon": "coin"}, {"at": "attendance", "text": "Attendance Allowance", "icon": "handshake"}, {"at": "carer's", "text": "Carer's Allowance", "icon": "red-heart"}, {"at": "pip", "text": "PIP", "icon": "check-mark-button"}]},
+  {"at": "you don't need", "type": "list", "tag": "GOOD NEWS", "head": "Nothing to *fill in*", "list_top": 640, "items": [{"at": "you don't need", "text": "No need to *claim*", "icon": "memo"}, {"at": "it's paid", "text": "Paid *automatically*", "icon": "check-mark-button"}, {"at": "it won't", "text": "Won't affect your other benefits", "icon": "shield"}]},
+  {"at": "on your bank", "type": "source", "tag": "ON YOUR STATEMENT", "head": "Look for *this*", "sources": ["DWP XB"], "note": "It may show up like this. Should have it, but nothing by 1 January? Contact Jobcentre Plus or the Pension Service."},
+  {"at": "share this", "type": "cta", "head": "Tell your *grandparents*", "items": ["Share this", "Save for later", "Follow @smartmoneyuk_"]}
+ ]}
