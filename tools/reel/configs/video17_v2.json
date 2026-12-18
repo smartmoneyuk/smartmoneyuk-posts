@@ -1,0 +1,12 @@
+{"title": "Christmas dinner for *less*", "cover_tag": "5 EASY WAYS", "cover_sub": "Cut the food bill, not the fun", "cover_icon": "turkey", "accent": "emerald", "duration": 36.4,
+ "keywords": ["cost a fortune", "five ways", "cut the bill", "count heads", "plan the menu", "own-brand", "frozen veg", "won't go off", "bring one dish", "leftovers", "nothing goes in the bin", "overbuy", "smart money uk"],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "5 WAYS TO CUT THE BILL", "lines": ["Christmas", "dinner", "for *less*"], "icon": "turkey"},
+  {"at": "one count", "type": "card", "badge": "1", "head": "Count heads, *then* shop", "sub": "Menu first, list second, shop last", "icon": "clipboard", "side": ["fork-and-knife-with-plate", "shopping-cart"]},
+  {"at": "two try", "type": "compare", "tag": "2. SWAP THE LABEL", "head": "Try *own-brand*", "left": {"label": "Big brand", "value": "££", "note": "Stuffing, sauces, desserts"}, "right": {"label": "Own-brand", "value": "£", "note": "Usually cheaper. Taste it and decide"}, "at_right": "own-brand"},
+  {"at": "three frozen", "type": "card", "badge": "3", "head": "Go for *frozen* veg", "sub": "Already prepped. Just cook it as the pack says", "icon": "broccoli", "side": ["snowflake", "carrot"]},
+  {"at": "it won't go", "type": "card", "tag": "BUY IT NOW, USE IT ON THE DAY", "head": "Ready for the *25th*", "sub": "Keep it in the freezer until you cook", "icon": "spiral-calendar", "side": ["snowflake", "christmas-tree"]},
+  {"at": "four if", "type": "card", "badge": "4", "head": "Hosting? *Share* it out", "sub": "One dish per guest. Ask about allergies first", "icon": "pot-of-food", "side": ["pie", "green-salad"]},
+  {"at": "five plan", "type": "list", "tag": "5. BEAT THE WASTE", "head": "Plan your *leftovers*", "items": [{"at": "turkey curry", "text": "Turkey *curry*", "icon": "curry-rice"}, {"at": "soup or", "text": "Soup", "icon": "steaming-bowl"}, {"at": "sandwiches", "text": "Sandwiches", "icon": "sandwich"}, {"at": "means nothing", "text": "Fridge within 2 hours, eat or freeze in 2 days", "icon": "ice"}]},
+  {"at": "save this", "type": "cta", "head": "What do you *overbuy*?", "items": ["Save for your shop", "Share with the host", "Follow @smartmoneyuk_"]}
+ ]}
