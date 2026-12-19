@@ -1,0 +1,156 @@
+{
+ "title": "Over £100? Pay *this* way",
+ "cover_tag": "BEFORE YOUR NEXT BIG BUY",
+ "cover_sub": "The legal protection on credit cards",
+ "cover_icon": "credit-card",
+ "accent": "emerald",
+ "duration": 35.1,
+ "keywords": [
+  "£100",
+  "better protected",
+  "section 75",
+  "£30,000",
+  "credit card",
+  "equally responsible",
+  "goes wrong",
+  "deposit",
+  "debit cards",
+  "chargeback",
+  "pay it off",
+  "interest",
+  "save this",
+  "smart money uk"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "BEFORE YOUR NEXT BIG BUY",
+   "lines": [
+    "Over *£100?*",
+    "Pay *this*",
+    "way"
+   ],
+   "icon": "credit-card"
+  },
+  {
+   "at": "it's called section",
+   "type": "card",
+   "tag": "IT'S THE LAW",
+   "head": "It's called *Section 75*",
+   "sub": "Part of the Consumer Credit Act 1974",
+   "icon": "shield",
+   "side": [
+    "balance-scale",
+    "credit-card"
+   ]
+  },
+  {
+   "at": "if one item",
+   "type": "list",
+   "tag": "WHEN IT APPLIES",
+   "head": "One item, *3* checks",
+   "items": [
+    {
+     "at": "more than",
+     "text": "Costs more than *£100*",
+     "icon": "shopping-bags"
+    },
+    {
+     "at": "up to",
+     "text": "Costs up to *£30,000*",
+     "icon": "pound-banknote"
+    },
+    {
+     "at": "you pay on",
+     "text": "Paid by *credit card*",
+     "icon": "credit-card"
+    }
+   ]
+  },
+  {
+   "at": "then the card",
+   "type": "card",
+   "tag": "IF SOMETHING GOES WRONG",
+   "head": "Both are *responsible*",
+   "sub": "The seller and the card company. Think faulty, not as described, or never arrived",
+   "icon": "handshake",
+   "side": [
+    "department-store",
+    "credit-card"
+   ]
+  },
+  {
+   "at": "even paying",
+   "type": "compare",
+   "tag": "EXAMPLE",
+   "head": "Even just the *deposit*",
+   "left": {
+    "label": "Deposit",
+    "value": "£20",
+    "note": "Paid on your credit card"
+   },
+   "right": {
+    "label": "Covered",
+    "value": "£200",
+    "note": "The full price of the item"
+   },
+   "at_right": "deposit"
+  },
+  {
+   "at": "debit cards",
+   "type": "list",
+   "tag": "DIFFERENT RULES",
+   "head": "Paid by *debit* card?",
+   "items": [
+    {
+     "at": "debit cards",
+     "text": "Not covered by Section 75",
+     "icon": "cross-mark"
+    },
+    {
+     "at": "but you",
+     "text": "Ask your bank for a *chargeback*",
+     "icon": "telephone-receiver"
+    },
+    {
+     "at": "for a chargeback",
+     "text": "Not a legal right, and time limits apply",
+     "icon": "warning"
+    }
+   ]
+  },
+  {
+   "at": "only use",
+   "type": "card",
+   "tag": "DEPENDS ON YOU",
+   "head": "Only if you can *pay it off*",
+   "sub": "Clear the full balance on time, so you don't pay interest",
+   "icon": "spiral-calendar",
+   "side": [
+    "pound-banknote",
+    "credit-card"
+   ]
+  },
+  {
+   "at": "save this",
+   "type": "source",
+   "tag": "CHECK BEFORE YOU BUY",
+   "head": "Know the *rules*",
+   "sources": [
+    "moneyhelper.org.uk"
+   ],
+   "note": "Marketplaces and PayPal can work differently"
+  },
+  {
+   "at": "follow smart",
+   "type": "cta",
+   "head": "Buying something *big*?",
+   "items": [
+    "Save for later",
+    "Share with a friend",
+    "Follow @smartmoneyuk_"
+   ]
+  }
+ ]
+}
