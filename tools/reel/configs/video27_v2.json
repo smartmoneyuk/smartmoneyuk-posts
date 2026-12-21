@@ -1,0 +1,23 @@
+{
+ "title": "Over 75? *Free* TV licence?",
+ "cover_tag": "CHECK FOR YOUR GRANDPARENTS",
+ "cover_sub": "If you or your partner gets Pension Credit",
+ "cover_icon": "television",
+ "accent": "emerald",
+ "duration": 32.3,
+ "keywords": ["seventy-five", "not need to pay", "pension credit", "partner", "free TV licence", "everyone", "seventy-four", "seventy-fifth birthday", "registered blind", "fifty percent off", "gov uk", "grandparents", "smart money uk"],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "KNOW SOMEONE OVER 75?", "lines": ["Over *75?*", "TV licence", "could be *£0*"], "icon": "television"},
+  {"at": "if you're seventy-five", "type": "list", "tag": "ONLY IF ELIGIBLE", "head": "Who gets it *free?*", "items": [
+    {"at": "seventy-five or older", "text": "You're *75 or older*", "icon": "older-person"},
+    {"at": "you get pension", "text": "*And* you get Pension Credit", "icon": "check-mark-button"},
+    {"at": "or you live", "text": "Or the partner you *live with* gets it", "icon": "people-hugging"}]},
+  {"at": "you can get a free", "type": "compare", "tag": "IF YOU QUALIFY", "head": "Free, for the *whole home*", "left": {"label": "Standard", "value": "£180", "note": "a year for a colour TV licence"}, "right": {"label": "75+ free", "value": "£0", "note": "Covers everyone at your address"}, "at_right": "free tv licence"},
+  {"at": "you can apply", "type": "timeline", "tag": "YOU NEED TO APPLY", "head": "When can you *apply?*", "items": [
+    {"at": "seventy-four", "date": "Age 74", "text": "Apply if you get Pension Credit"},
+    {"at": "it covers you", "date": "Age 75", "text": "Free from your birthday month", "accent": true}]},
+  {"at": "and if you're registered", "type": "stat", "tag": "A DISCOUNT, NOT FREE", "value": 50, "suffix": "%", "label": "*off* if you're registered blind, or live with someone who is", "icon": "television"},
+  {"at": "not sure if", "type": "source", "tag": "NOT SURE?", "head": "Check *Pension Credit* first", "sources": ["gov.uk/pension-credit"], "note": "It's what unlocks the free TV licence at 75+"},
+  {"at": "send this to", "type": "cta", "head": "Know someone *over 75?*", "items": ["Share with your grandparents", "Save for later", "Follow @smartmoneyuk_"]}
+ ]
+}
