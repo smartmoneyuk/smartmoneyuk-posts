@@ -1,0 +1,28 @@
+{
+ "title": "Is your flu jab *free?*",
+ "cover_tag": "NHS · ENGLAND",
+ "cover_sub": "65+, pregnant, carers, some health conditions + kids",
+ "cover_icon": "syringe",
+ "accent": "emerald",
+ "duration": 35.3,
+ "keywords": ["flu jab", "free", "sixty-five or over", "pregnant", "long-term health conditions", "care home", "main carer", "carer's allowance", "weakened immune system", "children", "gp surgery", "pharmacy", "thirty-first of march", "flu vaccine", "nhs website", "smart money uk"],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "NHS · ENGLAND", "lines": ["Your *flu* *jab*", "could be", "*free*"], "icon": "syringe"},
+  {"at": "you can get it free", "type": "list", "tag": "ONLY IF ELIGIBLE", "head": "Free if you're...", "items": [
+    {"at": "sixty-five or over", "text": "*65 or over*", "icon": "older-person"},
+    {"at": "pregnant", "text": "*Pregnant*", "icon": "pregnant-woman"},
+    {"at": "have certain", "text": "Living with certain *long-term conditions*", "icon": "stethoscope"}]},
+  {"at": "also if you live", "type": "list", "tag": "ONLY IF ELIGIBLE", "head": "Also *free* if you...", "items": [
+    {"at": "care home", "text": "Live in a *care home*", "icon": "house"},
+    {"at": "you're the main", "text": "Are a *main carer* or get Carer's Allowance", "icon": "people-hugging"},
+    {"at": "or you live with", "text": "Live with someone *immunocompromised*", "icon": "shield"}]},
+  {"at": "lots of children", "type": "eligibility", "head": "*Children* too", "chips": [
+    {"text": "Aged *2 or 3*", "kind": "eligible"},
+    {"text": "School: *Reception–Y11*", "kind": "eligible"}], "note": "Age on 31 Aug 2026. Usually a nasal spray. Some at-risk kids from 6 months."},
+  {"at": "a pharmacy", "type": "timeline", "tag": "WHERE + WHEN", "head": "Get it *free* at...", "items": [
+    {"at": "a pharmacy", "date": "GP or pharmacy", "text": "Your GP surgery, or a pharmacy that offers it"},
+    {"at": "thirty-first", "date": "31 Mar 2027", "text": "Last day this season", "accent": true}]},
+  {"at": "search flu", "type": "source", "tag": "OFFICIAL SOURCE", "head": "Search *\"flu vaccine\"*", "sources": ["nhs.uk"], "note": "Rules shown are for England"},
+  {"at": "share this", "type": "cta", "head": "Know someone who *qualifies?*", "items": ["Share this with them", "Save for later", "Follow @smartmoneyuk_"]}
+ ]
+}
