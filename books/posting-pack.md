@@ -2,7 +2,7 @@
 
 Everything needed to post the 13 book reels. Each video is 15 seconds, vertical 9:16 (1080×1920), and has **no audio**, so add a trending sound in Instagram while posting.
 
-- **Link in bio:** linktr.ee/sinchanamalleshbooks
+- **Link in bio:** linktr.ee/smartmoneyuk_
 - **Best time:** around 7:00pm UK, one reel a day.
 - **Format of every caption:** hook line, then what the book is for, then "link in bio", then 5 hashtags.
 - **Only post a reel once its book is LIVE on Amazon.** queue.json marks which are ready.
