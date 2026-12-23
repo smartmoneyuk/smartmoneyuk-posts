@@ -21,8 +21,19 @@ ITEMS = [
 
 md = open("books/posting-pack.md").read()
 caps = {}
-for m in re.finditer(r"^### (\d+)\. .*?\n\n(.*?)(?=\n### |\n## |\Z)", md, re.S | re.M):
+for m in re.finditer(r"^### (\d+)\. [^\n]*\n(.*?)(?=\n### |\n## |\Z)", md, re.S | re.M):
     caps[int(m.group(1))] = m.group(2).strip()
+
+# Owner's hashtag words (23 Dec): book, buy, visionboard, manifest, 2027, dreams, goals, happy, satisfied, fulfilled
+TAGS = {1: "#book #buy #happy #dreams #2027", 2: "#visionboard #manifest #2027 #dreams #goals",
+ 3: "#visionboard #book #2027 #goals #dreams", 4: "#book #goals #2027 #happy #satisfied",
+ 5: "#manifest #visionboard #2027 #dreams #fulfilled", 6: "#book #2027 #goals #happy #buy",
+ 7: "#book #2027 #happy #goals #fulfilled", 8: "#book #dreams #2027 #happy #goals",
+ 9: "#manifest #dreams #goals #2027 #book", 10: "#book #goals #2027 #happy #satisfied",
+ 11: "#book #happy #fulfilled #satisfied #manifest", 12: "#visionboard #manifest #2027 #dreams #book",
+ 13: "#book #2027 #goals #happy #buy"}
+for n in caps:
+    lines = caps[n].split("\n"); assert lines[-1].startswith("#"); lines[-1] = TAGS[n]; caps[n] = "\n".join(lines)
 
 q = []
 for n, f, book, amz, ready in ITEMS:
