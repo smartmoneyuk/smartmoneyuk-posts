@@ -4,6 +4,8 @@ Owner's request (23 Dec 2026): carousels three times a week, alongside the daily
 Mon + Wed = money (same rules as the money reels: facts verified on gov.uk / nhs.uk / HMRC / Ofgem or the official provider, eligibility shown honestly, no personal financial advice, never the owner's name).
 Fri = books (her Amazon journals/planners; link in bio = linktr.ee/sinchanamalleshbooks; cover images in books/covers/, crop more from books/*.mp4 at ~14s).
 Each carousel lives in carousels/<date>_<slug>/ with config.json, slide1..N.jpg, caption.txt. Build: tools/carousel/make.py (see its header).
+Colour theme: changes every week automatically (owner's request, 23 Dec). make.py picks it from the ISO week of the folder date and rotates
+plum, cream, teal, blush, forest, sky, sunset, so all three posts in one week match and the next week looks different. Don't override it.
 Hashtags: money = #moneysavingtips #savemoney #ukmoney #moneytips + ONE big topic tag (5 total). Books = 5 from the owner's words:
 book, buy, visionboard, manifest, 2027, dreams, goals, happy, satisfied, fulfilled.
 
