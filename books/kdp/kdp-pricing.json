@@ -1,0 +1,32 @@
+{
+ "scenes": [
+  {
+   "label": "The pricing mistake I <b>almost made</b> 😬",
+   "sub": "hardcovers cost more to print",
+   "card": "I nearly priced my hardcover journal at <b>£16.99</b>."
+  },
+  {
+   "label": "At £16.99",
+   "sub": "6x9 hardcover, premium colour",
+   "num": "1",
+   "card": "Royalty: just <b>£0.91</b> a copy<small>Printing cost £9.28</small>"
+  },
+  {
+   "label": "At £19.99",
+   "sub": "same book, £3 more",
+   "num": "2",
+   "card": "Royalty: <b>£2.71</b> a copy<small>Almost 3x more per sale</small>"
+  },
+  {
+   "label": "The lesson",
+   "sub": "check the royalty column",
+   "num": "!",
+   "card": "Price colour hardcovers like the <b>premium gifts</b> they are.<small>Always check KDP's royalty column before you publish.</small>"
+  },
+  {
+   "label": "The full process is in <b>my guide</b> 📘",
+   "sub": "follow for more · guide in bio",
+   "img": "books/kdp/ebook-cover.jpg"
+  }
+ ]
+}

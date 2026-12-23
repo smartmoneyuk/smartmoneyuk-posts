@@ -1,0 +1,32 @@
+{
+ "scenes": [
+  {
+   "label": "3 KDP <b>rejections</b> I got (and the fix)",
+   "sub": "save this before you upload",
+   "card": "Amazon rejected my books.<br><b>Here's exactly why.</b><small>So yours don't get rejected.</small>"
+  },
+  {
+   "label": "Rejection 1",
+   "sub": "cover text ≠ listing",
+   "num": "1",
+   "card": "The subtitle on my cover didn't match KDP.<small><b>Fix:</b> make the cover and the listing match word for word.</small>"
+  },
+  {
+   "label": "Rejection 2",
+   "sub": "no barcode space",
+   "num": "2",
+   "card": "My back cover design was too busy.<small><b>Fix:</b> leave a plain, light 2 x 1.2 inch area bottom right for the barcode.</small>"
+  },
+  {
+   "label": "Rejection 3",
+   "sub": "text too close to the edge",
+   "num": "3",
+   "card": "Page numbers sat too near the trim.<small><b>Fix:</b> keep all text at least 0.4 in from the edge.</small>"
+  },
+  {
+   "label": "The full process is in <b>my guide</b> 📘",
+   "sub": "follow for more · guide in bio",
+   "img": "books/kdp/ebook-cover.jpg"
+  }
+ ]
+}

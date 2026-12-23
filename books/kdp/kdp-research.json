@@ -1,0 +1,32 @@
+{
+ "scenes": [
+  {
+   "label": "How I pick books that <b>actually sell</b>",
+   "sub": "my 5-minute research method",
+   "card": "Don't make the book <b>you</b> like.<br>Make the book buyers are <b>searching for</b>."
+  },
+  {
+   "label": "Step 1",
+   "sub": "Amazon search bar",
+   "num": "1",
+   "card": "Type the start of an idea, like <b>\"vision board\"</b>.<small>Every suggestion is a real search.</small>"
+  },
+  {
+   "label": "Step 2",
+   "sub": "Pinterest",
+   "num": "2",
+   "card": "Search the idea and see which pins get the <b>most saves</b>.<small>That's the look buyers love.</small>"
+  },
+  {
+   "label": "Step 3",
+   "sub": "check the top 10",
+   "num": "3",
+   "card": "If the top 10 all look the same,<br>a <b>unique design</b> can win."
+  },
+  {
+   "label": "The full process is in <b>my guide</b> 📘",
+   "sub": "follow for more · guide in bio",
+   "img": "books/kdp/ebook-cover.jpg"
+  }
+ ]
+}

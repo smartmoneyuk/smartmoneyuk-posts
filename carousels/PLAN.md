@@ -1,23 +1,35 @@
-# Carousel plan (@smartmoneyuk_): Mon, Wed, Fri at about 12:20 UK
+# Carousel plan (@smartmoneyuk_): 5 a week at about 12:20 UK
 
-Owner's request (23 Dec 2026): carousels three times a week, alongside the daily 9:35 money reel and the 7pm book reel.
-Mon + Wed = money (same rules as the money reels: facts verified on gov.uk / nhs.uk / HMRC / Ofgem or the official provider, eligibility shown honestly, no personal financial advice, never the owner's name).
-Fri = books (her Amazon journals/planners; link in bio = linktr.ee/smartmoneyuk_; cover images in books/covers/, crop more from books/*.mp4 at ~14s).
-Each carousel lives in carousels/<date>_<slug>/ with config.json, slide1..N.jpg, caption.txt. Build: tools/carousel/make.py (see its header).
+Owner's direction (23 Dec 2026): money content AND book content; books need more reach and sales, so book carousels 2-3 times a week.
+Slots (keep them fixed so the audience gets used to them):
+- Mon + Wed = money (same rules as the money reels: every fact verified on gov.uk / nhs.uk / HMRC / Ofgem or the official provider,
+  eligibility shown honestly, no personal financial advice, never the owner's name).
+- Tue + Thu + Sat = books. VALUE FIRST: teach something useful (planning, saving, manifesting, journaling, or how she makes books on
+  Amazon KDP from her guide), then show the book(s) as the tool. Never say "buy". End with "follow @smartmoneyuk_ for more" and
+  "it's in my bio". Facts about books only from books/posting-pack.md and her guide (books/kdp/, the ebook PDF in the session).
+  Covers: books/covers/ (crop more from books/<book>-reel-15s.mp4 at ~14s, crop=820:1060:130:460); guide cover: books/kdp/ebook-cover.jpg.
+Link in bio: linktr.ee/smartmoneyuk_ (all books + the guide "Make Books, Get Paid" https://payhip.com/b/ZL7iA).
+Each carousel lives in carousels/<date>_<slug>/ with config.json, slide1..N.jpg, caption.txt. Build: tools/carousel/make.py.
 Colour theme: changes every week automatically (owner's request, 23 Dec). make.py picks it from the ISO week of the folder date and rotates
-plum, cream, teal, blush, forest, sky, sunset, so all three posts in one week match and the next week looks different. Don't override it.
-Hashtags: money = #moneysavingtips #savemoney #ukmoney #moneytips + ONE big topic tag (5 total). Books = 5 from the owner's words:
-book, buy, visionboard, manifest, 2027, dreams, goals, happy, satisfied, fulfilled.
+plum, cream, teal, blush, forest, sky, sunset, so the week's posts match and the next week looks different. Don't override it.
+Hashtags: money = #moneysavingtips #savemoney #ukmoney #moneytips + ONE big topic tag (5 total).
+Books = exactly 5, the best fit for that book, ONLY from her words: book, ebook, sell, visionboard, manifest, 2027, dreams, goals, happy, satisfied, fulfilled.
 
 | Date | Kind | Topic | Status |
 |---|---|---|---|
-| Fri 25 Dec | books | 2027 vision board in one evening: 5 steps + Vision Board 2027, Manifest 2027, Students | built |
+| Sat 26 Dec | books | 2027 vision board in one evening: 5 steps + Vision Board 2027, Manifest 2027, Students | built |
 | Mon 28 Dec | money | January money reset: a 6-step checklist (direct debits, subscriptions, meter reading, bank interest, council tax, budget) | |
+| Tue 29 Dec | books | How I publish a book on Amazon KDP in 6 steps (pick, design, build, check, upload, promote) + the guide | |
 | Wed 30 Dec | money | Free things your UK library card gets you (ebooks/audiobooks, computers, wifi, events; varies by council) | |
-| Fri 1 Jan | books | New Year rituals: Letters to My Future Self + 2027 The Year of Becoming | |
+| Thu 31 Dec | books | New Year's Eve rituals: a letter to your future self + monthly affirmations (Letters to My Future Self, The Year of Becoming) | |
+| Sat 2 Jan | books | No-spend January: how to run your first no-spend week (No-Spend Challenge Journal 2027) | |
 | Mon 4 Jan | money | Energy bills Jan to Mar 2027: what the Ofgem price cap means + 5 checks | |
-| Wed 6 Jan | money | No-spend January: rules that actually work | |
-| Fri 8 Jan | books | New Year goals that stick: No-Spend Challenge Journal + Fitness Journal for Women | |
-| Mon 11 Jan | money | Self Assessment by 31 Jan: the checklist | |
-| Wed 13 Jan | money | Could you be owed tax back? Common reasons (gov.uk) | |
-| Fri 15 Jan | books | Valentine's gift: What I Love About You (+ Scripting Journal for self-love) | |
+| Tue 5 Jan | books | KDP royalties explained with real numbers (paperback vs hardcover, the 369 pricing lesson) + the guide | |
+| Wed 6 Jan | money | Self Assessment by 31 Jan: the checklist | |
+| Thu 7 Jan | books | Manifesting 101: how to script your goals (Scripting Journal + Manifest 2027) | |
+| Sat 9 Jan | books | New Year, kinder habits: 12-week fitness tracking + a 30-day calm practice (Fitness Journal for Women, Ho'oponopono Journal) | |
+| Mon 11 Jan | money | Could you be owed tax back? Common reasons (gov.uk) | |
+| Tue 12 Jan | books | 5 KDP rejections and exactly how to fix them + the guide | |
+| Wed 13 Jan | money | Council Tax Reduction: who can get help (varies by council) | |
+| Thu 14 Jan | books | Valentine's on a budget: 5 thoughtful ideas (What I Love About You) | |
+| Sat 16 Jan | books | Plan your 2027 calmly: weekly planning in 10 minutes (2027 Planner) | |

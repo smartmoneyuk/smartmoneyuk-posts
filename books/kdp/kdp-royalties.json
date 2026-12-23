@@ -1,0 +1,32 @@
+{
+ "scenes": [
+  {
+   "label": "What I actually earn <b>per book</b>",
+   "sub": "real numbers, Amazon.co.uk",
+   "card": "One of my vision board books sells for <b>£14.99</b>.<small>But I don't get £14.99.</small>"
+  },
+  {
+   "label": "Step 1",
+   "sub": "KDP pays 60% of the price",
+   "num": "1",
+   "card": "£14.99 x 60% =<br><b>£8.99</b><small>for most paperbacks at normal prices</small>"
+  },
+  {
+   "label": "Step 2",
+   "sub": "Amazon prints it on demand",
+   "num": "2",
+   "card": "Minus printing:<br><b>£3.01</b><small>80 colour pages, 8.5 x 11 in</small>"
+  },
+  {
+   "label": "What I keep",
+   "sub": "per copy sold",
+   "num": "=",
+   "card": "<b>£5.98</b> a copy<small>No stock, no boxes, no upfront printing cost.</small>"
+  },
+  {
+   "label": "The full process is in <b>my guide</b> 📘",
+   "sub": "follow for more · guide in bio",
+   "img": "books/kdp/ebook-cover.jpg"
+  }
+ ]
+}

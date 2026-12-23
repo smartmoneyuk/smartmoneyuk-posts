@@ -1,0 +1,32 @@
+{
+ "scenes": [
+  {
+   "label": "Why my books <b>don't look the same</b>",
+   "sub": "the rule that changed my results",
+   "card": "Two of my books used the same photos and colours.<br><b>They competed with each other.</b>"
+  },
+  {
+   "label": "Rule 1",
+   "sub": "art style",
+   "num": "1",
+   "card": "A new <b>art style</b> for every book<small>photo, watercolour, collage, line art</small>"
+  },
+  {
+   "label": "Rule 2",
+   "sub": "palette + images",
+   "num": "2",
+   "card": "Colours and images <b>no other book</b> of yours uses<small>fresh images, never reused</small>"
+  },
+  {
+   "label": "Rule 3",
+   "sub": "the thumbnail test",
+   "num": "3",
+   "card": "Shrink your cover to <b>2 cm</b> on your phone.<small>Can you still read it? If not, simplify.</small>"
+  },
+  {
+   "label": "The full process is in <b>my guide</b> 📘",
+   "sub": "follow for more · guide in bio",
+   "img": "books/kdp/ebook-cover.jpg"
+  }
+ ]
+}
