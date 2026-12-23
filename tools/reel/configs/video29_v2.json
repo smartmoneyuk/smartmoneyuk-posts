@@ -1,0 +1,33 @@
+{
+ "title": "Boxing Day sales: *don't* overspend",
+ "cover_tag": "BEFORE YOU SHOP",
+ "cover_sub": "4 things to do first",
+ "cover_icon": "shopping-bags",
+ "accent": "emerald",
+ "duration": 29.5,
+ "keywords": [
+  "four things",
+  "overspend",
+  "list",
+  "total budget",
+  "price history",
+  "price tracker",
+  "really a deal",
+  "unsubscribe",
+  "tempted",
+  "sleep on",
+  "tomorrow",
+  "decide",
+  "shopping buddy",
+  "smart money uk"
+ ],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "BOXING DAY SALES", "lines": ["Sales on", "Boxing Day?", "Do *4* things first"], "icon": "shopping-bags"},
+  {"at": "one write", "type": "card", "badge": "1", "head": "Make a *list* + budget", "sub": "Only what you actually need, with one total to stick to", "icon": "memo", "side": ["pound-banknote", "shopping-cart"]},
+  {"at": "two check", "type": "card", "badge": "2", "head": "Check the *price history*", "sub": "A price tracker shows if it's really a deal", "icon": "chart-decreasing", "side": ["magnifying-glass-tilted-left", "label"]},
+  {"at": "three unsubscribe", "type": "card", "badge": "3", "head": "*Unsubscribe* from shop emails", "sub": "Fewer offers in your inbox, less temptation", "icon": "bell-with-slash", "side": ["e-mail", "mobile-phone"]},
+  {"at": "four sleep", "type": "card", "badge": "4", "head": "*Sleep* on it", "sub": "Not on your list? It waits a day", "icon": "sleeping-face", "side": ["bed", "crescent-moon"]},
+  {"at": "if you still", "type": "timeline", "tag": "THE NEXT-DAY RULE", "head": "Still want it *tomorrow?*", "items": [{"at": "if you", "date": "Today", "text": "Not on the list? Don't buy yet"}, {"at": "then decide", "date": "Tomorrow", "text": "Still want it? Then decide", "accent": true}]},
+  {"at": "save this", "type": "cta", "head": "Who's your *shopping buddy?*", "items": ["Save for the sales", "Share with your shopping buddy", "Follow @smartmoneyuk_"]}
+ ]
+}
