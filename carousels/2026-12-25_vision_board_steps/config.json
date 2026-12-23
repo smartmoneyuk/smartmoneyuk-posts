@@ -1,0 +1,13 @@
+{"kind": "books", "slides": [
+ {"type": "cover", "tag": "NEW YEAR, NEW PLAN", "title": "Your 2027 vision board in *one evening*", "sub": "5 simple steps, plus the kits that make it easy", "icon": "sparkles"},
+ {"type": "steps", "head": "5 steps to *your board*", "items": [
+   {"t": "Pick *5 areas* of your life", "s": "Money, health, home, love, career"},
+   {"t": "Write one goal for each", "s": "As if it's already happened"},
+   {"t": "Find pictures + words", "s": "One strong image per goal"},
+   {"t": "Cut, stick, leave space", "s": "Room to add wins during the year"},
+   {"t": "Put it where you'll *see it daily*", "s": "Bedroom wall, desk or fridge"}]},
+ {"type": "book", "tag": "NO PRINTING NEEDED", "head": "Vision Board *2027*", "image": "books/covers/vision-board-2027.jpg", "text": "Guided pages for every dream, plus 22 pages of ready-to-cut pictures, words and stickers. Just snip, stick and done."},
+ {"type": "book", "tag": "450+ CUT-OUTS", "head": "Manifest *2027*", "image": "books/covers/manifest-2027.jpg", "text": "450+ cut-out pictures, words and quotes for your dream-life board, plus scripting pages to write 2027 as if it already happened."},
+ {"type": "book", "tag": "FOR STUDENTS", "head": "Vision Board *for Students*", "image": "books/covers/vision-board-for-students-2027.jpg", "text": "400+ cut-out pictures, words, quotes and stickers for grades, uni, friends, money and self-care."},
+ {"type": "cta", "head": "Ready for *2027?*", "items": ["Save this for New Year's Eve", "Send it to your vision board buddy", "All books are on Amazon: link in bio"], "link": "linktr.ee/sinchanamalleshbooks"}
+]}
