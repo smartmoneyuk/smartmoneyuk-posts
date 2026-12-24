@@ -1,0 +1,21 @@
+{"kind": "books", "slides": [
+ {"type": "cover", "tag": "CHRISTMAS EVE", "title": "3 gifts that *mean more* than money", "sub": "Last-minute, heartfelt and ready by tonight", "icon": "wrapped-gift"},
+ {"type": "list", "head": "Gifts they'll *keep forever*", "items": [
+   {"t": "A letter: why you *love them*", "s": "Real memories beat anything in a shop", "icon": "love-letter"},
+   {"t": "A *time-capsule* letter", "s": "Write it now, open it in 1, 5 or 10 years", "icon": "hourglass-not-done"},
+   {"t": "A promise of *your time*", "s": "A date night or a day out, written down", "icon": "heart-with-ribbon"}]},
+ {"type": "steps", "head": "Write a letter they'll *keep*", "items": [
+   {"t": "Start with *one memory*", "s": "The day you met, a trip, a silly moment"},
+   {"t": "Name 3 things you love", "s": "Be specific: their laugh, how they help"},
+   {"t": "Say thank you for 2026", "s": "One thing they did that mattered"},
+   {"t": "Add a wish for *2027*", "s": "Something you want to do together"},
+   {"t": "Date it, sign it, seal it", "s": "They'll read it again for years"}]},
+ {"type": "steps", "head": "The *time-capsule* ritual", "items": [
+   {"t": "Write to your future self", "s": "Where you are now, what you hope for"},
+   {"t": "Pick when to open it", "s": "In 1 year, 5 years or 10 years"},
+   {"t": "Add *\"open when\"* letters", "s": "Open when you're sad, proud, stuck"},
+   {"t": "Seal it and *wait*", "s": "A lovely New Year's Eve ritual too"}]},
+ {"type": "book", "tag": "FOR SOMEONE YOU LOVE", "head": "What I *Love About You*", "image": "books/covers/what-i-love-about-you.jpg", "text": "A fill-in book about why you love them: sweet prompts, 14 love missions, date night ideas and love coupons. They'll keep it forever."},
+ {"type": "book", "tag": "A TIME CAPSULE JOURNAL", "head": "Letters to *My Future Self*", "image": "books/covers/letters-to-my-future-self.jpg", "text": "Letters to open in 1, 5 and 10 years, \"open when\" letters and seal stickers. The sweetest New Year ritual."},
+ {"type": "cta", "head": "Merry *Christmas* 🎄", "items": ["Save this for tonight", "Share it with a last-minute gifter", "Follow @smartmoneyuk_ for more", "Both books? It's in my bio"], "link": "linktr.ee/smartmoneyuk_"}
+]}
