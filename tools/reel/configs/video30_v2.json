@@ -1,0 +1,30 @@
+{
+ "title": "Christmas leftovers: keep them *safe*",
+ "cover_tag": "DON'T BIN THEM",
+ "cover_sub": "The 4 leftovers rules",
+ "cover_icon": "poultry-leg",
+ "accent": "emerald",
+ "duration": 27.6,
+ "keywords": [
+  "christmas leftovers",
+  "keep them safe",
+  "fridge or freezer",
+  "one to two hours",
+  "five degrees",
+  "two days",
+  "one day",
+  "defrosted",
+  "twenty-four hours",
+  "reheated once",
+  "smart money uk"
+ ],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "CHRISTMAS LEFTOVERS", "lines": ["Don't bin", "your leftovers", "Keep them *safe*"], "icon": "poultry-leg"},
+  {"at": "cool them", "type": "card", "head": "Fridge or freezer in *1–2 hours*", "sub": "Cool, cover, then put them away quickly", "icon": "alarm-clock", "side": ["snowflake", "fork-and-knife-with-plate"]},
+  {"at": "check your fridge", "type": "stat", "tag": "FRIDGE CHECK", "value": 5, "suffix": "°C", "label": "or *below*: check your fridge setting", "icon": "thermometer", "count_secs": 1.0},
+  {"at": "eat them or", "type": "compare", "head": "Eat or freeze *within*", "left": {"label": "Leftovers", "value": "2", "note": "days"}, "right": {"label": "Rice", "value": "1", "note": "day"}, "at_right": "rice dishes"},
+  {"at": "once something's", "type": "stat", "tag": "DEFROSTED?", "value": 24, "suffix": " hrs", "label": "Eat it within *24 hours*. Don't refreeze.", "icon": "stopwatch", "count_secs": 1.0},
+  {"at": "and cooked meat", "type": "card", "head": "Reheat leftovers *once*", "sub": "Until steaming hot all the way through. Source: Food Standards Agency", "icon": "fire", "side": ["fork-and-knife-with-plate", "cooked-rice"]},
+  {"at": "save this", "type": "cta", "head": "Merry *Christmas!*", "items": ["Save for tonight", "Share with whoever's cooking", "Follow @smartmoneyuk_"]}
+ ]
+}
