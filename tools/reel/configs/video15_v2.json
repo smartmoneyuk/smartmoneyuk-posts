@@ -1,0 +1,130 @@
+{
+ "title": "Married? Up to *£252* less tax",
+ "cover_tag": "MARRIAGE ALLOWANCE",
+ "cover_sub": "Check this with your other half",
+ "cover_icon": "ring",
+ "accent": "gold",
+ "duration": 38.2,
+ "keywords": [
+  "twelve and a half thousand",
+  "free money",
+  "marriage allowance",
+  "one thousand two hundred and sixty pounds",
+  "tax-free allowance",
+  "two hundred and fifty-two pounds",
+  "basic rate taxpayer",
+  "married",
+  "civil partnership",
+  "isn't enough",
+  "backdate",
+  "april 2022",
+  "gov uk",
+  "other half",
+  "smart money uk"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "MARRIED COUPLES",
+   "lines": [
+    "Married?",
+    "Missing",
+    "*free* *money*?"
+   ],
+   "icon": "ring"
+  },
+  {
+   "at": "it's called marriage",
+   "type": "stat",
+   "tag": "MARRIAGE ALLOWANCE",
+   "prefix": "£",
+   "value": 1260,
+   "label": "of the lower earner's *tax-free allowance*, passed to their partner",
+   "icon": "handshake",
+   "count_secs": 1.4
+  },
+  {
+   "at": "that can cut",
+   "type": "stat",
+   "tag": "UP TO",
+   "prefix": "£",
+   "value": 252,
+   "label": "*less tax* a year for the higher earner",
+   "icon": "chart-decreasing",
+   "count_secs": 1.0
+  },
+  {
+   "at": "the higher earner",
+   "type": "eligibility",
+   "head": "Who *can* claim?",
+   "chips": [
+    {
+     "text": "Lower earner: under *£12,570*",
+     "kind": "eligible"
+    },
+    {
+     "text": "Partner: *basic rate* tax",
+     "kind": "eligible"
+    }
+   ],
+   "note": "Basic rate usually means £12,571 to £50,270 (Scotland: starter, basic or intermediate rate, up to £43,662)."
+  },
+  {
+   "at": "you have to be",
+   "type": "list",
+   "tag": "THE KEY RULE",
+   "head": "Your *relationship*",
+   "items": [
+    {
+     "at": "you have to be",
+     "text": "Married or in a *civil partnership*",
+     "icon": "check-mark-button"
+    },
+    {
+     "at": "living together",
+     "text": "Living together *isn't enough*",
+     "icon": "cross-mark"
+    }
+   ]
+  },
+  {
+   "at": "and you can backdate",
+   "type": "timeline",
+   "tag": "MISSED OUT?",
+   "head": "You can *backdate* it",
+   "items": [
+    {
+     "at": "and you can backdate",
+     "date": "6 Apr 2022",
+     "text": "Earliest backdate",
+     "accent": true
+    },
+    {
+     "at": "if you were eligible",
+     "date": "Now",
+     "text": "Only years you were eligible"
+    }
+   ]
+  },
+  {
+   "at": "search marriage",
+   "type": "source",
+   "head": "Apply *free* on gov.uk",
+   "sources": [
+    "gov.uk: Marriage Allowance"
+   ],
+   "note": "The lower earner applies. Search \"Marriage Allowance\""
+  },
+  {
+   "at": "save this",
+   "type": "cta",
+   "head": "Send to your *other half*",
+   "items": [
+    "Save this",
+    "Share with your partner",
+    "Follow @smartmoneyuk_"
+   ]
+  }
+ ]
+}
