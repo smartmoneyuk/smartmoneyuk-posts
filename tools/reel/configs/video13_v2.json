@@ -1,0 +1,19 @@
+{
+ "title": "Unwanted present? *Can* you return it?",
+ "cover_tag": "AFTER CHRISTMAS",
+ "cover_sub": "Shop vs online: your rights",
+ "cover_icon": "wrapped-gift",
+ "accent": "gold",
+ "duration": 41.1,
+ "keywords": ["present", "actually return", "automatic right", "refund", "returns policy", "gift receipt", "online", "14 days", "change your mind", "another 14 days", "exceptions", "personalised", "hygiene seal", "faulty", "extra rights", "faulty goods", "citizens advice", "smart money uk"],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "UNWANTED PRESENTS", "lines": ["Unwanted", "*present?*", "Know your rights"], "icon": "wrapped-gift"},
+  {"at": "bought in a shop", "type": "card", "badge": "1", "head": "Bought in a *shop*?", "sub": "Nothing wrong with it? No automatic right to a refund", "icon": "department-store", "side": ["shopping-bags", "label"]},
+  {"at": "it depends on", "type": "eligibility", "head": "Can you *swap* it?", "chips": [{"text": "The shop's *returns policy*", "kind": "depends"}, {"text": "Always ask for a *gift receipt*"}], "note": "Many shops allow returns of unused items, but they don't have to"},
+  {"at": "bought online", "type": "timeline", "tag": "BOUGHT ONLINE", "head": "*14 + 14* days", "items": [{"at": "you usually get", "date": "14 days", "text": "to change your mind (from the day after it arrives)"}, {"at": "then another", "date": "+14 days", "text": "to send it back", "accent": true}]},
+  {"at": "some things are", "type": "list", "tag": "NO 14-DAY RIGHT", "head": "Some *exceptions*", "items": [{"at": "like personalised", "text": "Personalised items", "icon": "writing-hand"}, {"at": "broken hygiene", "text": "Broken hygiene seal", "icon": "lipstick"}]},
+  {"at": "if it's faulty", "type": "card", "badge": "!", "head": "*Faulty?* You have extra rights", "sub": "Different rules from just changing your mind", "icon": "hammer-and-wrench", "side": ["package", "check-mark-button"]},
+  {"at": "search faulty goods", "type": "source", "head": "Search *faulty goods*", "sources": ["citizensadvice.org.uk"], "note": "Free, independent consumer advice"},
+  {"at": "save this", "type": "cta", "head": "Save it for *after Christmas*", "items": ["Save this", "Share with family", "Follow @smartmoneyuk_"]}
+ ]
+}
