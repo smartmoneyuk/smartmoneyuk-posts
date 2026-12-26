@@ -1,8 +1,8 @@
-# Carousel plan (@smartmoneyuk_): 5 a week at about 12:20 UK
+# Carousel plan (@smartmoneyuk_): 6 a week (Mon-Sat) at about 12:20 UK
 
 Owner's direction (23 Dec 2026): money content AND book content; books need more reach and sales, so book carousels 2-3 times a week.
 Slots (keep them fixed so the audience gets used to them):
-- Mon + Wed = money (same rules as the money reels: every fact verified on gov.uk / nhs.uk / HMRC / Ofgem or the official provider,
+- Mon + Wed + Fri = money (owner, 26 Dec: 3 money carousels a week) (same rules as the money reels: every fact verified on gov.uk / nhs.uk / HMRC / Ofgem or the official provider,
   eligibility shown honestly, no personal financial advice, never the owner's name).
 - Tue + Thu + Sat = books. VALUE FIRST: teach something useful (planning, saving, manifesting, journaling, or how she makes books on
   Amazon KDP from her guide), then show the book(s) as the tool. Never say "buy". End with "follow @smartmoneyuk_ for more" and
@@ -23,14 +23,17 @@ Books = exactly 5, the best fit for that book, ONLY from her words: book, ebook,
 | Tue 29 Dec | books | How I publish a book on Amazon KDP in 6 steps (pick, design, build, check, upload, promote) + the guide | |
 | Wed 30 Dec | money | Free things your UK library card gets you (ebooks/audiobooks, computers, wifi, events; varies by council) | |
 | Thu 31 Dec | books | New Year's Eve rituals: a letter to your future self + monthly affirmations (Letters to My Future Self, The Year of Becoming) | |
+| Fri 1 Jan | money | New year benefits check: the free calculators gov.uk points to (Turn2us, Entitledto, Policy in Practice) and what they need | |
 | Sat 2 Jan | books | No-spend January: how to run your first no-spend week (No-Spend Challenge Journal 2027) | |
 | Mon 4 Jan | money | Energy bills Jan to Mar 2027: what the Ofgem price cap means + 5 checks | |
 | Tue 5 Jan | books | KDP royalties explained with real numbers (paperback vs hardcover, the 369 pricing lesson) + the guide | |
 | Wed 6 Jan | money | Self Assessment by 31 Jan: the checklist | |
 | Thu 7 Jan | books | Manifesting 101: how to script your goals (Scripting Journal + Manifest 2027) | |
+| Fri 8 Jan | money | Lower your water bill: social tariffs, WaterSure and the water meter check (varies by water company) | |
 | Sat 9 Jan | books | New Year, kinder habits: 12-week fitness tracking + a 30-day calm practice (Fitness Journal for Women, Ho'oponopono Journal) | |
 | Mon 11 Jan | money | Could you be owed tax back? Common reasons (gov.uk) | |
 | Tue 12 Jan | books | 5 KDP rejections and exactly how to fix them + the guide | |
 | Wed 13 Jan | money | Council Tax Reduction: who can get help (varies by council) | |
 | Thu 14 Jan | books | Valentine's on a budget: 5 thoughtful ideas (What I Love About You) | |
+| Fri 15 Jan | money | Budgeting basics: a simple monthly budget in 4 steps with the free MoneyHelper budget planner | |
 | Sat 16 Jan | books | Plan your 2027 calmly: weekly planning in 10 minutes (2027 Planner) | |
