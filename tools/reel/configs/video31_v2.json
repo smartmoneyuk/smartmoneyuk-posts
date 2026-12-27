@@ -1,0 +1,18 @@
+{
+ "title": "Unclaimed *Child Trust Fund?*",
+ "cover_tag": "BORN 2002–2011?",
+ "cover_sub": "Money in your name? Free check on gov.uk",
+ "cover_icon": "pound-banknote",
+ "accent": "emerald",
+ "duration": 34.8,
+ "keywords": ["september 2002", "january 2011", "money with your name", "child trust fund", "two hundred and fifty pounds", "take control", "sixteen", "eighteen", "hundreds of thousands", "haven't been claimed", "find a child trust fund", "gov.uk", "free", "national insurance number", "smart money uk"],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "BORN 2002–2011?", "lines": ["Money with", "*your* *name*", "on it?"], "icon": "birthday-cake"},
+  {"at": "the government opened", "type": "eligibility", "head": "Who *got one?*", "chips": [{"text": "Born *1 Sep 2002 – 2 Jan 2011*", "kind": "eligible"}, {"text": "*Child Benefit* was paid for you", "kind": "eligible"}], "note": "The government opened a Child Trust Fund for these children"},
+  {"at": "put in at least", "type": "stat", "tag": "PAID IN BY THE GOVERNMENT", "prefix": "£", "value": 250, "label": "At least this. Many got more, plus *growth* since", "icon": "pound-banknote", "count_secs": 1.2},
+  {"at": "you can take control", "type": "timeline", "tag": "WHEN IT'S YOURS", "head": "Your *age* matters", "items": [{"at": "take control", "date": "Age 16", "text": "Take control of the account"}, {"at": "eighteen", "date": "Age 18", "text": "Take the money out", "accent": true}]},
+  {"at": "hundreds of thousands", "type": "card", "badge": "!", "head": "*Hundreds of thousands* unclaimed", "sub": "Many young adults have never checked theirs", "icon": "hourglass-not-done", "side": ["envelope", "magnifying-glass-tilted-left"]},
+  {"at": "search find", "type": "source", "tag": "OFFICIAL SOURCE", "head": "Search *\"find a Child Trust Fund\"*", "sources": ["gov.uk"], "note": "Free. Have your National Insurance number ready"},
+  {"at": "send this", "type": "cta", "head": "Know someone born *2002–2011?*", "items": ["Send this to them", "Save for later", "Follow @smartmoneyuk_"]}
+ ]
+}
