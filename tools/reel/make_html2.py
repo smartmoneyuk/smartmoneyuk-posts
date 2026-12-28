@@ -192,8 +192,8 @@ S.forEach((s,i)=>{
    s.tis=s.items.map((it,j)=>{const ti=el('div','ti'+(it.accent?' acc':''),`<div class="dot"></div><div class="d">${it.date}</div><div class="x">${it.text}</div>`,`top:${y0+j*step}px`);d.appendChild(ti);return ti});
  } else if(s.type==='compare'){
    const L=s.left,R=s.right;
-   s.l=el('div','cmp',`<div class="k">${L.label}</div><div class="v">${L.value}</div><div class="n">${L.note||''}</div>`,'left:70px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14)');
-   s.r=el('div','cmp',`<div class="k">${R.label}</div><div class="v" style="color:var(--gold)">${R.value}</div><div class="n">${R.note||''}</div>`,'left:580px;background:linear-gradient(160deg,rgba(16,185,129,.35),rgba(16,185,129,.1));border:2px solid var(--em)');
+   s.l=el('div','cmp',`<div class="k">${L.label}</div><div class="v" style="${L.value.length>5?'font-size:104px':''}">${L.value}</div><div class="n">${L.note||''}</div>`,'left:70px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14)');
+   s.r=el('div','cmp',`<div class="k">${R.label}</div><div class="v" style="color:var(--gold);${R.value.length>5?'font-size:104px':''}">${R.value}</div><div class="n">${R.note||''}</div>`,'left:580px;background:linear-gradient(160deg,rgba(16,185,129,.35),rgba(16,185,129,.1));border:2px solid var(--em)');
    if(s.head)d.appendChild(el('div','h',em(s.head),`top:${top}px`));
    d.appendChild(s.l);d.appendChild(s.r);
  } else if(s.type==='eligibility'){

@@ -1,0 +1,18 @@
+{
+ "title": "Energy bills *up 26%*",
+ "cover_tag": "FROM 1 JANUARY",
+ "cover_sub": "What the new price cap means, and what to do now",
+ "cover_icon": "high-voltage",
+ "accent": "gold",
+ "duration": 37.7,
+ "keywords": ["first of january", "price cap", "twenty-six percent", "january to march", "direct debit", "two thousand one hundred and sixty-six pounds", "one thousand seven hundred and twenty-three", "unit rates", "standing charge", "total bill", "use more, pay more", "ofgem", "a hundred and sixty pounds", "contact your supplier", "support", "smart money uk"],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "ENERGY PRICE CAP", "lines": ["Bills go *up*", "on", "*1* *January*"], "icon": "high-voltage"},
+  {"at": "the price cap rises", "type": "stat", "tag": "1 JAN – 31 MAR 2027", "prefix": "+", "value": 26, "suffix": "%", "label": "Ofgem's new *price cap*, for a typical home", "icon": "chart-increasing", "count_secs": 1.0},
+  {"at": "for a typical home", "type": "compare", "tag": "TYPICAL HOME · DIRECT DEBIT", "head": "A year, *gas + electricity*", "left": {"label": "Until 31 Dec", "value": "£1,723", "note": "a year"}, "right": {"label": "From 1 Jan", "value": "£2,166", "note": "a year, if prices stayed"}, "at_right": "that's two thousand"},
+  {"at": "the cap limits", "type": "card", "tag": "GOOD TO KNOW", "head": "It caps *prices*, not your *bill*", "sub": "Unit rates + standing charge are capped. Use more, pay more.", "icon": "electric-plug", "side": ["light-bulb", "house"]},
+  {"at": "if you pay when", "type": "stat", "tag": "PAY ON RECEIPT OF BILL?", "prefix": "£", "value": 160, "label": "Average yearly saving by switching to *Direct Debit* (Ofgem)", "icon": "credit-card", "count_secs": 1.1},
+  {"at": "struggling to pay", "type": "source", "tag": "STRUGGLING TO PAY?", "head": "Contact *your supplier*", "sources": ["ofgem.gov.uk"], "note": "Suppliers must offer support if you ask"},
+  {"at": "save this and", "type": "cta", "head": "Beat the *January* rise", "items": ["Save this", "Share it", "Follow @smartmoneyuk_"]}
+ ]
+}
