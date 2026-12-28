@@ -24,20 +24,20 @@ Books = exactly 5, the best fit for that book, ONLY from her words: book, ebook,
 | Thu 24 Dec | books | Christmas Eve: 3 meaningful gifts that aren't about money (a written letter, a time-capsule letter, a couples journal: Letters to My Future Self, What I Love About You) | posted 18122540054620131 |
 | Sat 26 Dec | books | 2027 vision board in one evening: 5 steps + Vision Board 2027, Manifest 2027, Students | posted 18129568216929682 |
 | Mon 28 Dec | money | January money reset: a 6-step checklist (direct debits, subscriptions, meter reading, bank interest, council tax, budget) | posted 18487370524137573 |
-| Tue 29 Dec | books | How I publish a book on Amazon KDP in 6 steps (pick, design, build, check, upload, promote) + the guide || cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
+| Tue 29 Dec | books | How I publish a book on Amazon KDP in 6 steps (pick, design, build, check, upload, promote) + the guide | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
 | Wed 30 Dec | money | Free things your UK library card gets you (ebooks/audiobooks, computers, wifi, events; varies by council) | |
-| Thu 31 Dec | books | New Year's Eve rituals: a letter to your future self + monthly affirmations (Letters to My Future Self, The Year of Becoming) || cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
+| Thu 31 Dec | books | New Year's Eve rituals: a letter to your future self + monthly affirmations (Letters to My Future Self, The Year of Becoming) | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
 | Fri 1 Jan | money | New year benefits check: the free calculators gov.uk points to (Turn2us, Entitledto, Policy in Practice) and what they need | |
-| Sat 2 Jan | books | No-spend January: how to run your first no-spend week (No-Spend Challenge Journal 2027) || cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
+| Sat 2 Jan | books | No-spend January: how to run your first no-spend week (No-Spend Challenge Journal 2027) | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
 | Mon 4 Jan | money | Energy bills Jan to Mar 2027: what the Ofgem price cap means + 5 checks | |
-| Tue 5 Jan | books | KDP royalties explained with real numbers (paperback vs hardcover, the 369 pricing lesson) + the guide || cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
+| Tue 5 Jan | books | KDP royalties explained with real numbers (paperback vs hardcover, the 369 pricing lesson) + the guide | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
 | Wed 6 Jan | money | Self Assessment by 31 Jan: the checklist | |
-| Thu 7 Jan | books | Manifesting 101: how to script your goals (Scripting Journal + Manifest 2027) || cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
+| Thu 7 Jan | books | Manifesting 101: how to script your goals (Scripting Journal + Manifest 2027) | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
 | Fri 8 Jan | money | Lower your water bill: social tariffs, WaterSure and the water meter check (varies by water company) | |
-| Sat 9 Jan | books | New Year, kinder habits: 12-week fitness tracking + a 30-day calm practice (Fitness Journal for Women, Ho'oponopono Journal) || cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
+| Sat 9 Jan | books | New Year, kinder habits: 12-week fitness tracking + a 30-day calm practice (Fitness Journal for Women, Ho'oponopono Journal) | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
 | Mon 11 Jan | money | Could you be owed tax back? Common reasons (gov.uk) | |
-| Tue 12 Jan | books | 5 KDP rejections and exactly how to fix them + the guide || cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
+| Tue 12 Jan | books | 5 KDP rejections and exactly how to fix them + the guide | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
 | Wed 13 Jan | money | Council Tax Reduction: who can get help (varies by council) | |
-| Thu 14 Jan | books | Valentine's on a budget: 5 thoughtful ideas (What I Love About You) || cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
+| Thu 14 Jan | books | Valentine's on a budget: 5 thoughtful ideas (What I Love About You) | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
 | Fri 15 Jan | money | Budgeting basics: a simple monthly budget in 4 steps with the free MoneyHelper budget planner | |
-| Sat 16 Jan | books | Plan your 2027 calmly: weekly planning in 10 minutes (2027 Planner) || cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
+| Sat 16 Jan | books | Plan your 2027 calmly: weekly planning in 10 minutes (2027 Planner) | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
