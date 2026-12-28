@@ -1,0 +1,89 @@
+{
+ "kind": "money",
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "SAVE FOR 1 JANUARY",
+   "title": "Your *January* money reset",
+   "sub": "6 quick checks before the new bills land",
+   "icon": "spiral-calendar"
+  },
+  {
+   "type": "stat",
+   "tag": "WHY NOW",
+   "value": "26%",
+   "label": "The energy price cap *rises* from 1 January 2027",
+   "note": "Typical dual fuel Direct Debit home: £1,723 to £2,166 a year if it stayed at this level. The cap limits unit rates and standing charges, not your total bill.",
+   "source": "Ofgem, 25 Nov 2026"
+  },
+  {
+   "type": "steps",
+   "tag": "CHECKS 1 TO 3",
+   "head": "Bills and *payments*",
+   "items": [
+    {
+     "t": "Read every *direct debit*",
+     "s": "Taken in error? The Direct Debit Guarantee means your bank refunds you once it's confirmed"
+    },
+    {
+     "t": "Cancel *subscriptions* you don't use",
+     "s": "Look back through December's bank statement"
+    },
+    {
+     "t": "Take a *meter reading* on 1 Jan",
+     "s": "Snap a dated photo so your bill uses a real reading, not an estimate"
+    }
+   ],
+   "source": "directdebit.co.uk"
+  },
+  {
+   "type": "chips",
+   "tag": "CHECK 4",
+   "head": "Is your savings interest *tax-free?*",
+   "chips": [
+    {
+     "text": "Basic rate taxpayer: up to *£1,000* interest",
+     "kind": "depends"
+    },
+    {
+     "text": "Higher rate taxpayer: up to *£500*",
+     "kind": "depends"
+    },
+    {
+     "text": "Additional rate taxpayer: *£0*",
+     "kind": "depends"
+    }
+   ],
+   "note": "This is the Personal Savings Allowance. Other income under £17,570? The starting rate for savings can add up to £5,000 more.",
+   "source": "gov.uk"
+  },
+  {
+   "type": "list",
+   "tag": "CHECKS 5 AND 6",
+   "head": "Spread it and *plan it*",
+   "items": [
+    {
+     "t": "Council Tax is usually *10 payments*",
+     "s": "Struggling? Contact your council: they can spread it over 12 months",
+     "icon": "house"
+    },
+    {
+     "t": "Make a budget with the *free* MoneyHelper planner",
+     "s": "It adds up income and outgoings and shows what's left",
+     "icon": "memo"
+    }
+   ],
+   "source": "gov.uk + moneyhelper.org.uk"
+  },
+  {
+   "type": "cta",
+   "head": "Start 2027 *in control*",
+   "items": [
+    "Save this for 1 January",
+    "Share it with someone who's resetting too",
+    "Follow for more UK money tips"
+   ],
+   "link": "linktr.ee/smartmoneyuk_"
+  }
+ ]
+}
