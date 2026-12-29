@@ -1,0 +1,30 @@
+{
+ "scenes": [
+  {
+   "label": "New Year's Eve plan: <b>vision board night</b> 🎉",
+   "sub": "your 2027, in one hour",
+   "card": "Swap the countdown scrolling for <b>one hour</b> planning your 2027."
+  },
+  {
+   "label": "For your <b>whole 2027</b>",
+   "sub": "22 pages of cut-out pictures",
+   "img": "books/covers/vision-board-2027.jpg"
+  },
+  {
+   "label": "For <b>students</b> 🎀",
+   "sub": "400+ pictures, words, stickers",
+   "img": "books/covers/vision-board-for-students-2027.jpg"
+  },
+  {
+   "label": "For <b>manifesting</b> ✨",
+   "sub": "450+ pictures + scripting pages",
+   "img": "books/covers/manifest-2027.jpg"
+  },
+  {
+   "label": "Snip, stick, <b>done</b> ✂️",
+   "sub": "follow for more · all in my bio",
+   "num": "!",
+   "card": "Under each picture write one line:<br><b>\"By December 2027, I…\"</b>"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "scenes": [
+  {
+   "label": "Make your 2027 vision board <b>actually work</b>",
+   "sub": "3 tips before New Year",
+   "card": "Most vision boards end up <b>in a drawer</b>.<br>Here's how to make yours stick."
+  },
+  {
+   "label": "Tip 1",
+   "sub": "clear beats crowded",
+   "num": "1",
+   "card": "Pick <b>5 areas</b>: money, health, home, love, career.<small>One strong picture for each.</small>"
+  },
+  {
+   "label": "Tip 2",
+   "sub": "add a feeling",
+   "num": "2",
+   "card": "Next to each picture, write <b>how it will feel</b>.<small>Calm. Proud. Free.</small>"
+  },
+  {
+   "label": "Tip 3",
+   "sub": "put it where you look",
+   "num": "3",
+   "card": "Stick it where you see it <b>every morning</b>.<small>Mirror, wardrobe door or phone lock screen.</small>"
+  },
+  {
+   "label": "No printing, <b>no magazines</b> ✂️",
+   "sub": "Vision Board 2027 · in my bio",
+   "img": "books/covers/vision-board-2027.jpg"
+  }
+ ]
+}
