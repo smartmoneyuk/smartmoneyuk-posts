@@ -1,0 +1,69 @@
+{
+ "title": "New to *scripting*?",
+ "cover_tag": "SCRIPTING JOURNAL",
+ "cover_sub": "Start with one area",
+ "cover_icon": "seedling",
+ "keywords": [
+  "day one",
+  "one area",
+  "present tense",
+  "so grateful",
+  "next area",
+  "scripting journal"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "NEW TO SCRIPTING?",
+   "lines": [
+    "Not your whole life",
+    "on *day* *one*"
+   ],
+   "icon": "seedling"
+  },
+  {
+   "at": "pick one area",
+   "type": "card",
+   "head": "Pick *one* area",
+   "tag": "STEP 1",
+   "sub": "Money, love, career, health or family",
+   "icon": "round-pushpin"
+  },
+  {
+   "at": "write one page",
+   "type": "card",
+   "head": "One page, *present tense*",
+   "tag": "STEP 2",
+   "sub": "\"I'm so grateful that…\"",
+   "icon": "writing-hand"
+  },
+  {
+   "at": "do that for",
+   "type": "card",
+   "head": "Then the *next area*",
+   "tag": "STEP 3",
+   "sub": "After one week",
+   "icon": "spiral-calendar"
+  },
+  {
+   "at": "my scripting journal",
+   "type": "card",
+   "tag": "SCRIPTING JOURNAL",
+   "head": "All *5 areas*",
+   "footage": "broll/books/scripting-journal.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 21.8
+}

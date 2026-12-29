@@ -1,0 +1,64 @@
+{
+ "title": "A gift that lasts *forever*",
+ "cover_tag": "VALENTINE'S",
+ "cover_sub": "Better than flowers",
+ "cover_icon": "rose",
+ "keywords": [
+  "lasts forever",
+  "why you love them",
+  "love coupons",
+  "date nights",
+  "their face"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "VALENTINE'S",
+   "lines": [
+    "A gift that",
+    "lasts *forever*"
+   ],
+   "icon": "rose"
+  },
+  {
+   "at": "fill in a book",
+   "type": "card",
+   "head": "Why you *love* them",
+   "sub": "Memories, inside jokes, things you never say",
+   "icon": "writing-hand"
+  },
+  {
+   "at": "add a few",
+   "type": "card",
+   "head": "+ *Love coupons*",
+   "sub": "For date nights",
+   "icon": "ticket"
+  },
+  {
+   "at": "hand it over",
+   "type": "card",
+   "head": "Watch their *face*",
+   "icon": "smiling-face-with-hearts"
+  },
+  {
+   "at": "what i love about you has",
+   "type": "card",
+   "tag": "WHAT I LOVE ABOUT YOU",
+   "head": "Prompts + *coupons*",
+   "footage": "broll/books/what-i-love-about-you.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 23.6
+}

@@ -1,0 +1,80 @@
+{
+ "title": "A letter for *next NYE*",
+ "cover_tag": "LETTERS TO MY FUTURE SELF",
+ "cover_sub": "Your New Year's Eve ritual",
+ "cover_icon": "love-letter",
+ "keywords": [
+  "new year's eve",
+  "three lines",
+  "proud of",
+  "seal it",
+  "how far you've come"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "NEW YEAR'S EVE",
+   "lines": [
+    "Your future self",
+    "will *thank* *you*"
+   ],
+   "icon": "love-letter"
+  },
+  {
+   "at": "write three lines",
+   "type": "list",
+   "head": "Write *3 lines*",
+   "items": [
+    {
+     "at": "where you are",
+     "text": "Where you are now",
+     "icon": "round-pushpin"
+    },
+    {
+     "at": "what you're hoping",
+     "text": "What you hope for",
+     "icon": "glowing-star"
+    },
+    {
+     "at": "one thing you're proud",
+     "text": "One proud thing",
+     "icon": "trophy"
+    }
+   ]
+  },
+  {
+   "at": "seal it",
+   "type": "card",
+   "head": "*Seal it*",
+   "tag": "STEP 2",
+   "sub": "Write when to open it on the front",
+   "icon": "envelope"
+  },
+  {
+   "at": "when you open",
+   "type": "card",
+   "head": "See how *far you've come*",
+   "icon": "sparkling-heart"
+  },
+  {
+   "at": "my time capsule",
+   "type": "card",
+   "tag": "LETTERS TO MY FUTURE SELF",
+   "head": "*1, 5 & 10* years",
+   "footage": "broll/books/letters-to-my-future-self.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 26.3
+}

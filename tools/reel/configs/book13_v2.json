@@ -1,0 +1,65 @@
+{
+ "title": "*12* affirmations, one year",
+ "cover_tag": "THE YEAR OF BECOMING",
+ "cover_sub": "One a month, every morning",
+ "cover_icon": "sparkles",
+ "keywords": [
+  "twelve affirmations",
+  "one affirmation",
+  "every morning",
+  "add up"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "2027",
+   "lines": [
+    "*12* affirmations",
+    "one year"
+   ],
+   "icon": "sparkles"
+  },
+  {
+   "at": "pick just one",
+   "type": "card",
+   "head": "*One* a month",
+   "tag": "STEP 1",
+   "sub": "One affirmation for each month",
+   "icon": "spiral-calendar"
+  },
+  {
+   "at": "read it every",
+   "type": "card",
+   "head": "Read it *every morning*",
+   "tag": "STEP 2",
+   "sub": "Then move to the next month",
+   "icon": "sun"
+  },
+  {
+   "at": "small words",
+   "type": "card",
+   "head": "Small words *add up*",
+   "icon": "seedling"
+  },
+  {
+   "at": "my year of becoming",
+   "type": "card",
+   "tag": "THE YEAR OF BECOMING",
+   "head": "New *affirmation* monthly",
+   "footage": "broll/books/the-year-of-becoming.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 20.5
+}

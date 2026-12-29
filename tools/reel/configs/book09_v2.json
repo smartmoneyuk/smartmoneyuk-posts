@@ -1,0 +1,70 @@
+{
+ "title": "Vision board in *one night*",
+ "cover_tag": "VISION BOARD IMAGES",
+ "cover_sub": "Theme by theme",
+ "cover_icon": "sparkles",
+ "keywords": [
+  "one night",
+  "theme by theme",
+  "one picture",
+  "one word",
+  "done"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "VISION BOARD",
+   "lines": [
+    "Done in",
+    "*one* *night*"
+   ],
+   "icon": "sparkles"
+  },
+  {
+   "at": "go theme by",
+   "type": "card",
+   "head": "Theme by *theme*",
+   "tag": "STEP 1",
+   "sub": "Money, love, travel, career…",
+   "icon": "round-pushpin",
+   "side": [
+    "airplane",
+    "pound-banknote"
+   ]
+  },
+  {
+   "at": "for each theme",
+   "type": "card",
+   "head": "*1* picture + *1* word",
+   "tag": "STEP 2",
+   "icon": "scissors"
+  },
+  {
+   "at": "stick the words",
+   "type": "card",
+   "head": "Stick & *done*",
+   "tag": "STEP 3",
+   "icon": "check-mark-button"
+  },
+  {
+   "at": "my vision board images",
+   "type": "card",
+   "tag": "1000+ PICTURES",
+   "head": "*12 themes*",
+   "footage": "broll/books/vision-board-images-book-2027.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 21.3
+}

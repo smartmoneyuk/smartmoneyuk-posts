@@ -1,0 +1,66 @@
+{
+ "title": "Romantic *and free*",
+ "cover_tag": "VALENTINE'S",
+ "cover_sub": "2 minutes, lands every time",
+ "cover_icon": "love-letter",
+ "keywords": [
+  "most romantic",
+  "free",
+  "three small things",
+  "smile",
+  "two minutes"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "VALENTINE'S",
+   "lines": [
+    "Romantic",
+    "*and* *free*"
+   ],
+   "icon": "love-letter"
+  },
+  {
+   "at": "write down three",
+   "type": "card",
+   "head": "*3 small things*",
+   "tag": "STEP 1",
+   "sub": "They did this week that made you smile",
+   "icon": "memo"
+  },
+  {
+   "at": "then read them",
+   "type": "card",
+   "head": "Read them *out*",
+   "tag": "STEP 2",
+   "icon": "two-hearts"
+  },
+  {
+   "at": "it takes two",
+   "type": "card",
+   "head": "*2 minutes*",
+   "sub": "And it lands every time",
+   "icon": "sparkling-heart"
+  },
+  {
+   "at": "my couples journal",
+   "type": "card",
+   "tag": "WHAT I LOVE ABOUT YOU",
+   "head": "*14* love missions",
+   "footage": "broll/books/what-i-love-about-you.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "emerald",
+ "duration": 25.8
+}

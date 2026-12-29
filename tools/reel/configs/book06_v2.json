@@ -1,0 +1,72 @@
+{
+ "title": "The scripting step *most skip*",
+ "cover_tag": "SCRIPTING JOURNAL",
+ "cover_sub": "Record it, then listen",
+ "cover_icon": "studio-microphone",
+ "keywords": [
+  "most people skip",
+  "out loud",
+  "record it",
+  "every morning",
+  "own voice",
+  "feel real",
+  "scripting journal"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "SCRIPTING",
+   "lines": [
+    "The part most",
+    "people *skip*"
+   ],
+   "icon": "studio-microphone"
+  },
+  {
+   "at": "after you write",
+   "type": "card",
+   "head": "Read it & *record it*",
+   "tag": "STEP 1",
+   "sub": "Out loud, on your phone",
+   "icon": "studio-microphone",
+   "side": [
+    "mobile-phone"
+   ]
+  },
+  {
+   "at": "then listen",
+   "type": "card",
+   "head": "Listen *every morning*",
+   "tag": "STEP 2",
+   "sub": "Getting ready or on your commute",
+   "icon": "headphone"
+  },
+  {
+   "at": "hearing it",
+   "type": "card",
+   "head": "Your voice makes it *real*",
+   "tag": "WHY",
+   "icon": "sparkles"
+  },
+  {
+   "at": "my scripting journal",
+   "type": "card",
+   "tag": "SCRIPTING JOURNAL",
+   "head": "Fill-in *scripts*",
+   "footage": "broll/books/scripting-journal.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "emerald",
+ "duration": 25.6
+}

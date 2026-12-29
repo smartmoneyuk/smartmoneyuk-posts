@@ -1,0 +1,67 @@
+{
+ "title": "What makes you *happy*?",
+ "cover_tag": "THE YEAR OF BECOMING",
+ "cover_sub": "A tiny habit that shows you",
+ "cover_icon": "red-heart",
+ "keywords": [
+  "tiny habit",
+  "colour in a heart",
+  "look back",
+  "full of hearts",
+  "more of that"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "TINY HABIT",
+   "lines": [
+    "What makes you",
+    "*happy*?"
+   ],
+   "icon": "smiling-face-with-hearts"
+  },
+  {
+   "at": "every day that",
+   "type": "card",
+   "head": "Colour a *heart*",
+   "tag": "STEP 1",
+   "sub": "On every day that felt good",
+   "icon": "red-heart"
+  },
+  {
+   "at": "at the end",
+   "type": "card",
+   "head": "*Look back* monthly",
+   "tag": "STEP 2",
+   "sub": "What did you do on the heart days?",
+   "icon": "magnifying-glass-tilted-left"
+  },
+  {
+   "at": "then do more",
+   "type": "card",
+   "head": "Do *more* of that",
+   "tag": "STEP 3",
+   "icon": "sparkling-heart"
+  },
+  {
+   "at": "2027 the year of becoming has",
+   "type": "card",
+   "tag": "THE YEAR OF BECOMING",
+   "head": "A heart for *every day*",
+   "footage": "broll/books/the-year-of-becoming.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "emerald",
+ "duration": 20.9
+}

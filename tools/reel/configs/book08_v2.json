@@ -1,0 +1,59 @@
+{
+ "title": "Stop printing at *2am*",
+ "cover_tag": "VISION BOARD IMAGES",
+ "cover_sub": "Pick a colour mood first",
+ "cover_icon": "artist-palette",
+ "keywords": [
+  "colour mood",
+  "soft neutrals",
+  "bold brights",
+  "old-money greens",
+  "put together"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "VISION BOARD",
+   "lines": [
+    "Printing pictures",
+    "at *2am*?"
+   ],
+   "icon": "alarm-clock"
+  },
+  {
+   "at": "tip pick a colour",
+   "type": "card",
+   "head": "Pick a *colour mood*",
+   "tag": "TIP",
+   "sub": "Soft neutrals, bold brights or old-money greens",
+   "icon": "artist-palette"
+  },
+  {
+   "at": "when the pictures match",
+   "type": "card",
+   "head": "Looks *put together*",
+   "sub": "When the pictures match",
+   "icon": "framed-picture"
+  },
+  {
+   "at": "my vision board images",
+   "type": "card",
+   "tag": "1000+ PICTURES",
+   "head": "*12 themes*",
+   "footage": "broll/books/vision-board-images-book-2027.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "emerald",
+ "duration": 24.8
+}

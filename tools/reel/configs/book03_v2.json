@@ -1,0 +1,60 @@
+{
+ "title": "Student vision board *that works*",
+ "cover_tag": "STUDENTS",
+ "cover_sub": "Put it where you revise",
+ "cover_icon": "graduation-cap",
+ "keywords": [
+  "where you revise",
+  "straight a's",
+  "dream uni offer",
+  "self-care",
+  "balance matters"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "STUDENTS",
+   "lines": [
+    "Put your board",
+    "where you *revise*"
+   ],
+   "icon": "books"
+  },
+  {
+   "at": "when you see",
+   "type": "card",
+   "head": "Goal in *front of you*",
+   "tag": "WHY IT WORKS",
+   "sub": "Straight A's. Dream uni offer.",
+   "icon": "graduation-cap"
+  },
+  {
+   "at": "add one picture",
+   "type": "card",
+   "head": "Friends + *self-care*",
+   "tag": "BALANCE",
+   "sub": "Balance matters",
+   "icon": "two-hearts"
+  },
+  {
+   "at": "my student vision board",
+   "type": "card",
+   "tag": "FOR STUDENTS",
+   "head": "*400+* cut-outs",
+   "footage": "broll/books/vision-board-for-students-2027.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 28.3
+}

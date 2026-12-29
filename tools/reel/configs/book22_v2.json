@@ -1,0 +1,79 @@
+{
+ "title": "*4 phrases* that changed me",
+ "cover_tag": "HO'OPONOPONO",
+ "cover_sub": "Try it for 2 minutes tonight",
+ "cover_icon": "cherry-blossom",
+ "keywords": [
+  "four phrases",
+  "i'm sorry",
+  "please forgive me",
+  "thank you",
+  "i love you",
+  "let go"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "MINDSET",
+   "lines": [
+    "*4* *phrases*",
+    "changed my mindset"
+   ],
+   "icon": "cherry-blossom"
+  },
+  {
+   "at": "i'm sorry",
+   "type": "list",
+   "head": "The *4* phrases",
+   "items": [
+    {
+     "at": "i'm sorry",
+     "text": "I'm sorry",
+     "icon": "folded-hands"
+    },
+    {
+     "at": "please forgive",
+     "text": "Please forgive me",
+     "icon": "dove"
+    },
+    {
+     "at": "thank you",
+     "text": "Thank you",
+     "icon": "sparkles"
+    },
+    {
+     "at": "i love you",
+     "text": "I love you",
+     "icon": "red-heart"
+    }
+   ]
+  },
+  {
+   "at": "tonight say them",
+   "type": "card",
+   "head": "*2 minutes* tonight",
+   "sub": "Think of one thing to let go of",
+   "icon": "dove"
+  },
+  {
+   "at": "my 30-day guided",
+   "type": "card",
+   "tag": "HO'OPONOPONO JOURNAL",
+   "head": "*30-day* practice",
+   "footage": "broll/books/hooponopono-journal.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "emerald",
+ "duration": 21.5
+}

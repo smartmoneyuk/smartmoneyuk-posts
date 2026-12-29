@@ -1,0 +1,67 @@
+{
+ "title": "Start *smaller*",
+ "cover_tag": "FITNESS JOURNAL",
+ "cover_sub": "3 workouts a week, 12 weeks",
+ "cover_icon": "flexed-biceps",
+ "keywords": [
+  "stronger 2027",
+  "smaller",
+  "three workouts",
+  "every sunday",
+  "twelve weeks"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "FITNESS",
+   "lines": [
+    "A stronger 2027?",
+    "Start *smaller*"
+   ],
+   "icon": "flexed-biceps"
+  },
+  {
+   "at": "three workouts",
+   "type": "card",
+   "head": "*3 workouts* a week",
+   "tag": "STEP 1",
+   "sub": "That's it",
+   "icon": "woman-lifting-weights"
+  },
+  {
+   "at": "tick each one",
+   "type": "card",
+   "head": "Tick, then *look back*",
+   "tag": "STEP 2",
+   "sub": "Every Sunday",
+   "icon": "check-mark-button"
+  },
+  {
+   "at": "twelve weeks",
+   "type": "card",
+   "head": "*12 weeks* of ticks",
+   "sub": "That's how habits stick",
+   "icon": "spiral-calendar"
+  },
+  {
+   "at": "my fitness journal",
+   "type": "card",
+   "tag": "FITNESS JOURNAL FOR WOMEN",
+   "head": "*84-day* tracker",
+   "footage": "broll/books/fitness-journal-for-women.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "emerald",
+ "duration": 21.8
+}

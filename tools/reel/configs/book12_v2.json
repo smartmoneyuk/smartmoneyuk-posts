@@ -1,0 +1,77 @@
+{
+ "title": "\"Open when\" *letters*",
+ "cover_tag": "GIFT IDEA",
+ "cover_sub": "The sweetest gift you can write",
+ "cover_icon": "love-letter",
+ "keywords": [
+  "open when",
+  "sweetest gift",
+  "seal each one",
+  "someone you love"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "GIFT IDEA",
+   "lines": [
+    "\"Open when\"",
+    "*letters*"
+   ],
+   "icon": "love-letter"
+  },
+  {
+   "at": "write a few",
+   "type": "list",
+   "head": "Open when…",
+   "items": [
+    {
+     "at": "you're sad",
+     "text": "You're sad",
+     "icon": "pink-heart"
+    },
+    {
+     "at": "you need a laugh",
+     "text": "You need a laugh",
+     "icon": "smiling-face-with-hearts"
+    },
+    {
+     "at": "you're proud",
+     "text": "You're proud of yourself",
+     "icon": "trophy"
+    }
+   ]
+  },
+  {
+   "at": "seal each one",
+   "type": "card",
+   "head": "*Seal* each one",
+   "icon": "envelope"
+  },
+  {
+   "at": "you can write",
+   "type": "card",
+   "head": "For you or *a loved one*",
+   "icon": "two-hearts"
+  },
+  {
+   "at": "my letters to",
+   "type": "card",
+   "tag": "LETTERS TO MY FUTURE SELF",
+   "head": "*Open when* letters",
+   "footage": "broll/books/letters-to-my-future-self.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "emerald",
+ "duration": 23.9
+}

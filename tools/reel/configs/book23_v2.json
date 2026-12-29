@@ -1,0 +1,66 @@
+{
+ "title": "*30 days* of letting go",
+ "cover_tag": "HO'OPONOPONO",
+ "cover_sub": "A forgiveness practice",
+ "cover_icon": "dove",
+ "keywords": [
+  "30 days",
+  "forgiveness",
+  "one thing",
+  "four phrases",
+  "lighter"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "30 DAYS",
+   "lines": [
+    "*30* *days* of",
+    "forgiveness"
+   ],
+   "icon": "dove"
+  },
+  {
+   "at": "each day pick",
+   "type": "card",
+   "head": "*One thing* a day",
+   "tag": "STEP 1",
+   "sub": "That still bothers you",
+   "icon": "round-pushpin"
+  },
+  {
+   "at": "write it down",
+   "type": "card",
+   "head": "Write + *4 phrases*",
+   "tag": "STEP 2",
+   "sub": "I'm sorry. Please forgive me. Thank you. I love you.",
+   "icon": "writing-hand"
+  },
+  {
+   "at": "by the end",
+   "type": "card",
+   "head": "It feels *lighter*",
+   "icon": "relieved-face"
+  },
+  {
+   "at": "my ho'oponopono journal",
+   "type": "card",
+   "tag": "HO'OPONOPONO JOURNAL",
+   "head": "*30-day* healing",
+   "footage": "broll/books/hooponopono-journal.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 25.7
+}

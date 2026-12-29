@@ -1,0 +1,64 @@
+{
+ "title": "*10 minutes* on Sunday",
+ "cover_tag": "2027 PLANNER",
+ "cover_sub": "Plan your week the easy way",
+ "cover_icon": "alarm-clock",
+ "keywords": [
+  "ten minutes",
+  "sunday",
+  "three",
+  "around them",
+  "still get done"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "SUNDAY PLAN",
+   "lines": [
+    "*10* *minutes*",
+    "saves my week"
+   ],
+   "icon": "alarm-clock"
+  },
+  {
+   "at": "first write your",
+   "type": "card",
+   "head": "Your *3 must-dos*",
+   "tag": "STEP 1",
+   "icon": "memo"
+  },
+  {
+   "at": "then fit everything",
+   "type": "card",
+   "head": "Fit the rest *around*",
+   "tag": "STEP 2",
+   "icon": "spiral-calendar"
+  },
+  {
+   "at": "if a week",
+   "type": "card",
+   "head": "Bad week? *Still done*",
+   "icon": "check-mark-button"
+  },
+  {
+   "at": "my floral hardcover",
+   "type": "card",
+   "tag": "2027 PLANNER",
+   "head": "Monthly + *weekly* pages",
+   "footage": "broll/books/2027-planner.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 21.3
+}

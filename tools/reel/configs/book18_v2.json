@@ -1,0 +1,71 @@
+{
+ "title": "*10-minute* subscription check",
+ "cover_tag": "MONEY CHECK",
+ "cover_sub": "Do it before January ends",
+ "cover_icon": "magnifying-glass-tilted-left",
+ "keywords": [
+  "10-minute",
+  "banking app",
+  "every subscription",
+  "keep or cancel",
+  "be honest"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "MONEY CHECK",
+   "lines": [
+    "The *10-minute*",
+    "subscription audit"
+   ],
+   "icon": "magnifying-glass-tilted-left"
+  },
+  {
+   "at": "open your banking",
+   "type": "card",
+   "head": "Scroll back *1 month*",
+   "tag": "STEP 1",
+   "sub": "In your banking app",
+   "icon": "mobile-phone"
+  },
+  {
+   "at": "write down every",
+   "type": "card",
+   "head": "List *every* one",
+   "tag": "STEP 2",
+   "sub": "TV, music, apps, boxes, gym",
+   "icon": "memo"
+  },
+  {
+   "at": "next to each",
+   "type": "card",
+   "head": "*Keep* or *cancel*?",
+   "tag": "STEP 3",
+   "sub": "Be honest about what you used",
+   "icon": "check-mark-button",
+   "side": [
+    "cross-mark"
+   ]
+  },
+  {
+   "at": "my no-spend challenge",
+   "type": "card",
+   "tag": "NO-SPEND CHALLENGE 2027",
+   "head": "Subscription *audit*",
+   "footage": "broll/books/no-spend-challenge-2027.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "emerald",
+ "duration": 23.6
+}

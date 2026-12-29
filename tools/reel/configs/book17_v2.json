@@ -1,0 +1,67 @@
+{
+ "title": "Try a *no-spend week*",
+ "cover_tag": "NO-SPEND CHALLENGE",
+ "cover_sub": "Save in January without the misery",
+ "cover_icon": "pound-banknote",
+ "keywords": [
+  "no-spend week",
+  "allowed",
+  "seven days",
+  "colour it in",
+  "streak"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "JANUARY",
+   "lines": [
+    "Try a",
+    "*no-spend* *week*"
+   ],
+   "icon": "pound-banknote"
+  },
+  {
+   "at": "step one",
+   "type": "card",
+   "head": "Write what's *allowed*",
+   "tag": "STEP 1",
+   "sub": "Rent, bills, food shop, travel to work",
+   "icon": "memo"
+  },
+  {
+   "at": "step two",
+   "type": "card",
+   "head": "The rest waits *7 days*",
+   "tag": "STEP 2",
+   "icon": "hourglass-not-done"
+  },
+  {
+   "at": "step three",
+   "type": "card",
+   "head": "*Colour in* each day",
+   "tag": "STEP 3",
+   "sub": "The streak keeps you going",
+   "icon": "artist-palette"
+  },
+  {
+   "at": "my no-spend challenge",
+   "type": "card",
+   "tag": "NO-SPEND CHALLENGE 2027",
+   "head": "Colour-in *days*",
+   "footage": "broll/books/no-spend-challenge-2027.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 26.4
+}

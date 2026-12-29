@@ -1,0 +1,71 @@
+{
+ "title": "Vision board in *one evening*",
+ "cover_tag": "VISION BOARD 2027",
+ "cover_sub": "My 3-step method",
+ "cover_icon": "scissors",
+ "keywords": [
+  "one evening",
+  "five areas",
+  "one picture",
+  "december 2027",
+  "vision board 2027"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "2027 VISION BOARD",
+   "lines": [
+    "Your vision board",
+    "in *one* *evening*"
+   ],
+   "icon": "scissors"
+  },
+  {
+   "at": "first i write",
+   "type": "card",
+   "head": "Write your *5 areas*",
+   "tag": "STEP 1",
+   "sub": "Down the side of the page",
+   "icon": "memo"
+  },
+  {
+   "at": "then i pick",
+   "type": "card",
+   "head": "*One* picture each",
+   "tag": "STEP 2",
+   "sub": "Just one, so it stays clear",
+   "icon": "framed-picture"
+  },
+  {
+   "at": "then i cut",
+   "type": "card",
+   "head": "Cut, stick, *date it*",
+   "tag": "STEP 3",
+   "sub": "December 2027",
+   "icon": "scissors",
+   "side": [
+    "spiral-calendar"
+   ]
+  },
+  {
+   "at": "in my vision board",
+   "type": "card",
+   "tag": "VISION BOARD 2027",
+   "head": "Ready to *cut out*",
+   "footage": "broll/books/vision-board-2027.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "emerald",
+ "duration": 26.2
+}

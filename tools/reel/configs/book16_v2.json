@@ -1,0 +1,64 @@
+{
+ "title": "*One word* each month",
+ "cover_tag": "BOHO MONTHLY PLANNER",
+ "cover_sub": "A slow-planning tip",
+ "cover_icon": "herb",
+ "keywords": [
+  "one word",
+  "calm",
+  "brave",
+  "rested",
+  "just start"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "SLOW PLANNING",
+   "lines": [
+    "*One* *word*",
+    "each month"
+   ],
+   "icon": "herb"
+  },
+  {
+   "at": "calm brave",
+   "type": "card",
+   "head": "*Calm.* Brave. Rested.",
+   "icon": "cherry-blossom"
+  },
+  {
+   "at": "plan around that",
+   "type": "card",
+   "head": "Plan around *the word*",
+   "sub": "Not a long to-do list",
+   "icon": "memo"
+  },
+  {
+   "at": "my boho monthly",
+   "type": "card",
+   "tag": "BOHO MONTHLY PLANNER",
+   "head": "Calm *boho* style",
+   "footage": "broll/books/boho-monthly-planner.webm"
+  },
+  {
+   "at": "start slow",
+   "type": "card",
+   "head": "Just *start*",
+   "sub": "Start slow, start soft",
+   "icon": "seedling"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "emerald",
+ "duration": 22.9
+}

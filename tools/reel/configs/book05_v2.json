@@ -1,0 +1,68 @@
+{
+ "title": "Vision board or *scripting*?",
+ "cover_tag": "MANIFEST 2027",
+ "cover_sub": "Why I do both",
+ "cover_icon": "thought-balloon",
+ "keywords": [
+  "do both",
+  "what i see",
+  "what i feel",
+  "keeps me going",
+  "manifest 2027"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "MANIFESTING",
+   "lines": [
+    "Vision board",
+    "or *scripting*?"
+   ],
+   "icon": "thought-balloon"
+  },
+  {
+   "at": "the board is",
+   "type": "card",
+   "head": "Board = what I *see*",
+   "tag": "SEE",
+   "sub": "One picture for each dream",
+   "icon": "eyes"
+  },
+  {
+   "at": "scripting is what",
+   "type": "card",
+   "head": "Script = what I *feel*",
+   "tag": "FEEL",
+   "sub": "Written as if it already happened",
+   "icon": "writing-hand"
+  },
+  {
+   "at": "seeing and feeling",
+   "type": "card",
+   "head": "Together they *work*",
+   "tag": "BOTH",
+   "sub": "That's what keeps me going",
+   "icon": "sparkling-heart"
+  },
+  {
+   "at": "that's why manifest",
+   "type": "card",
+   "tag": "MANIFEST 2027",
+   "head": "*Both* in one book",
+   "footage": "broll/books/manifest-2027.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 24.1
+}

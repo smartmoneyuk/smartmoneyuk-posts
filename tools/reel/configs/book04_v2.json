@@ -1,0 +1,68 @@
+{
+ "title": "The scripting *trick*",
+ "cover_tag": "MANIFEST 2027",
+ "cover_sub": "Write 2027 like it already happened",
+ "cover_icon": "sparkles",
+ "keywords": [
+  "scripting",
+  "past tense",
+  "already happened",
+  "so grateful",
+  "every morning",
+  "manifest 2027"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "MANIFESTING",
+   "lines": [
+    "The scripting",
+    "*trick*"
+   ],
+   "icon": "sparkles"
+  },
+  {
+   "at": "write your goal",
+   "type": "card",
+   "head": "Write it in the *past tense*",
+   "tag": "STEP 1",
+   "sub": "As if it already happened",
+   "icon": "writing-hand"
+  },
+  {
+   "at": "start with",
+   "type": "card",
+   "head": "\"I'm so *grateful* that…\"",
+   "tag": "STEP 2",
+   "sub": "Then keep going for one page",
+   "icon": "memo"
+  },
+  {
+   "at": "read it back",
+   "type": "card",
+   "head": "Read it *every morning*",
+   "tag": "STEP 3",
+   "icon": "sun"
+  },
+  {
+   "at": "manifest 2027 has",
+   "type": "card",
+   "tag": "MANIFEST 2027",
+   "head": "Scripting pages + *450+* pictures",
+   "footage": "broll/books/manifest-2027.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "emerald",
+ "duration": 24.8
+}

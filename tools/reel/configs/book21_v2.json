@@ -1,0 +1,65 @@
+{
+ "title": "Don't break the *chain*",
+ "cover_tag": "FITNESS JOURNAL",
+ "cover_sub": "The trick to sticking with exercise",
+ "cover_icon": "link",
+ "keywords": [
+  "break the chain",
+  "mark it",
+  "10-minute walk",
+  "streak",
+  "whole trick"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "FITNESS",
+   "lines": [
+    "Don't break",
+    "the *chain*"
+   ],
+   "icon": "link"
+  },
+  {
+   "at": "every day you move",
+   "type": "card",
+   "head": "*Mark* every day",
+   "tag": "STEP 1",
+   "sub": "Even a 10-minute walk",
+   "icon": "person-walking"
+  },
+  {
+   "at": "after a week",
+   "type": "card",
+   "head": "Protect the *streak*",
+   "tag": "STEP 2",
+   "icon": "fire"
+  },
+  {
+   "at": "that's the whole",
+   "type": "card",
+   "head": "The *whole trick*",
+   "icon": "sparkles"
+  },
+  {
+   "at": "my fitness journal",
+   "type": "card",
+   "tag": "FITNESS JOURNAL FOR WOMEN",
+   "head": "*84-day* tracker",
+   "footage": "broll/books/fitness-journal-for-women.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 20.1
+}

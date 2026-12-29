@@ -1,0 +1,67 @@
+{
+ "title": "Goals already *slipping*?",
+ "cover_tag": "FIRST WEEK OF JANUARY",
+ "cover_sub": "Do this, not a restart",
+ "cover_icon": "hourglass-not-done",
+ "keywords": [
+  "first week of january",
+  "slipping",
+  "one minute",
+  "one small thing",
+  "small steps"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "JANUARY",
+   "lines": [
+    "Goals already",
+    "*slipping*?"
+   ],
+   "icon": "hourglass-not-done"
+  },
+  {
+   "at": "don't start again",
+   "type": "card",
+   "head": "Look for *1 minute*",
+   "tag": "STEP 1",
+   "sub": "Don't start again",
+   "icon": "eyes"
+  },
+  {
+   "at": "pick one picture",
+   "type": "card",
+   "head": "One *small thing*",
+   "tag": "STEP 2",
+   "sub": "For one picture, today",
+   "icon": "check-mark-button"
+  },
+  {
+   "at": "small steps",
+   "type": "card",
+   "head": "Small steps *win*",
+   "sub": "over a perfect plan you never start",
+   "icon": "seedling"
+  },
+  {
+   "at": "vision board 2027 and",
+   "type": "card",
+   "tag": "VISION BOARD + MANIFEST",
+   "head": "Both in *my bio*",
+   "footage": "broll/books/vision-board-2027.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "emerald",
+ "duration": 21.0
+}

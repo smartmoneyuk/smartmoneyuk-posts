@@ -1,0 +1,77 @@
+{
+ "title": "Why vision boards *fail*",
+ "cover_tag": "VISION BOARD 2027",
+ "cover_sub": "3 fixes before New Year",
+ "cover_icon": "framed-picture",
+ "keywords": [
+  "drawer",
+  "too crowded",
+  "no feeling",
+  "hidden away",
+  "every morning",
+  "no printing",
+  "vision board 2027"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "VISION BOARDS",
+   "lines": [
+    "Why vision boards",
+    "*fail*"
+   ],
+   "icon": "framed-picture"
+  },
+  {
+   "at": "one it's too crowded",
+   "type": "card",
+   "head": "Too *crowded*",
+   "tag": "REASON 1",
+   "sub": "5 areas, ONE strong picture each",
+   "icon": "framed-picture",
+   "side": [
+    "house",
+    "red-heart"
+   ]
+  },
+  {
+   "at": "two there's no feeling",
+   "type": "card",
+   "head": "No *feeling*",
+   "tag": "REASON 2",
+   "sub": "Write how it will feel: calm, proud, free",
+   "icon": "smiling-face-with-hearts"
+  },
+  {
+   "at": "three it's hidden away",
+   "type": "card",
+   "head": "Hidden *away*",
+   "tag": "REASON 3",
+   "sub": "Put it where you look every morning",
+   "icon": "mirror",
+   "side": [
+    "mobile-phone"
+   ]
+  },
+  {
+   "at": "my vision board 2027 kit",
+   "type": "card",
+   "tag": "VISION BOARD 2027",
+   "head": "No printing, *no magazines*",
+   "footage": "broll/books/vision-board-2027.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 37.4
+}
