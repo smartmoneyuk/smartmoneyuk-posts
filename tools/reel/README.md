@@ -25,3 +25,4 @@ Recordings that differ from the script: Video 16 does say "You don't need to app
 your seventy-fifth birthday" (checked 21 Dec by segment alignment). Video 18 says "pays for itself after a couple of trips"; railcard.co.uk says "a few trips", so the on-screen card says "a few". V18 was aligned in 5 chunks split at pauses (video18_words.json).
 Known rough alignment lines: V16 (3-4, hand-timed from sub-segment alignment in video16_words.json), V40 (5-6), V42 (5), V44 (1-2), V46 (2-4), V48 (4, 6).
 Video 12 says "or on a low income" (true for Scotland only), so its on-screen eligibility scene shows the England & Wales rules.
+Book34: full alignment squashed lines 3-5; aligned line by line with cuts at 3.6, 7.65, 10.8, 13.9, 17.0s (lines 1 and 6 from the full pass).

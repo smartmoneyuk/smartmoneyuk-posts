@@ -301,3 +301,121 @@ Publish on the day and you're already too late. My guide has a 30-day launch pla
 📖 Make Books, Get Paid is in my bio
 
 #ebook #sell #book #goals #2027""")
+G_URL = "https://payhip.com/b/ZL7iA"
+V[28] = ("Make Books, Get Paid (KDP guide)", G_URL, """Amazon rejected my books. Here's why, so yours don't get rejected 📚
+
+1️⃣ Cover subtitle didn't match the listing → make them match word for word
+2️⃣ No barcode space → leave a plain 2 x 1.2 inch area, bottom right of the back cover
+3️⃣ Text too close to the edge → keep everything at least 0.4 in from the trim
+
+A rejection just puts your book back in Draft. Fix the exact thing they list and resubmit.
+
+📘 Follow @smartmoneyuk_ for more KDP tips
+📖 My full guide is in my bio
+
+#ebook #book #sell #goals #dreams""")
+V[29] = ("Make Books, Get Paid (KDP guide)", G_URL, """Here's what I actually earn per book on Amazon KDP 💷
+
+A real example, one of my vision board books on Amazon.co.uk:
+💷 Price: £14.99
+✖️ KDP pays 60% for most paperbacks at normal prices = £8.99
+➖ Printing 80 colour pages: £3.01
+✅ I keep £5.98 a copy, with no stock and no upfront printing costs
+
+Lower prices can get a lower rate, so always check the royalty column.
+
+📘 Follow @smartmoneyuk_ for more KDP tips
+📖 My guide is in my bio
+Results vary, no income is guaranteed.
+
+#ebook #sell #book #goals #2027""")
+V[30] = ("Make Books, Get Paid (KDP guide)", G_URL, """I nearly made a big pricing mistake on Amazon KDP 😬
+
+📕 6x9 hardcover journal at £16.99 → printing costs £9.28, so I'd get just 91p a copy
+📗 At £19.99 → I get £2.71, almost 3x more per sale
+
+Price colour hardcovers like the premium gifts they are, and always check the royalty column before you publish.
+
+📘 Follow @smartmoneyuk_ for more KDP tips
+📖 My guide is in my bio
+Results vary, no income is guaranteed.
+
+#ebook #sell #book #goals #satisfied""")
+V[31] = ("Make Books, Get Paid (KDP guide)", G_URL, """Two of my books used the same photos and colours, and they competed with each other 🎨
+
+So now:
+1️⃣ Every book gets its own art style: photo, watercolour, collage or line art
+2️⃣ Every book gets colours and images no other book of mine uses
+3️⃣ The thumbnail test: shrink the cover to 2 cm on your phone. Can't read it? Simplify it.
+
+My guide covers the full design process.
+
+📘 Follow @smartmoneyuk_ for more KDP tips
+📖 It's in my bio
+
+#ebook #book #sell #goals #dreams""")
+V[32] = ("Make Books, Get Paid (KDP guide)", G_URL, """My 3-point check before every Amazon KDP upload ✅
+
+1️⃣ The title on the cover matches KDP word for word
+2️⃣ A clear 2 x 1.2 inch barcode space on the back cover
+3️⃣ All text at least 0.4 inches from the edge
+
+These three checks saved me from rejections.
+
+📌 Save this for your next upload
+📘 Follow @smartmoneyuk_ for more
+📖 My full guide is in my bio
+
+#ebook #book #sell #goals #satisfied""")
+V[33] = ("Make Books, Get Paid (KDP guide)", G_URL, """I publish books on Amazon with the help of AI. Here's what that actually looks like 🤖
+
+1️⃣ Research first: what are people actually searching for? AI can't guess that for you
+2️⃣ AI prompts help with ideas and pages, but I design every book to look different
+3️⃣ Check everything before you upload
+
+My 18-page guide has the copy-paste AI prompts I use, real royalty numbers and a 30-day launch plan.
+
+📘 Follow @smartmoneyuk_ for more KDP tips
+📖 It's in my bio
+Results vary, no income is guaranteed.
+
+#ebook #book #sell #goals #dreams""")
+V[34] = ("Make Books, Get Paid (KDP guide)", G_URL, """Everyone asks how I make books on Amazon, so I put it all in one guide 📘
+
+Inside Make Books, Get Paid (18 pages):
+💷 Real royalty numbers from my own books
+✅ The rejections I got and exactly how I fixed them
+🗓️ A 30-day launch plan
+🤖 Copy-paste AI prompts
+
+Free tip from it: publish 4 to 8 weeks before the season peaks.
+
+📘 Follow @smartmoneyuk_ for more KDP tips
+📖 The guide is in my bio
+Results vary, no income is guaranteed.
+
+#ebook #book #sell #goals #fulfilled""")
+V[35] = ("Make Books, Get Paid (KDP guide)", G_URL, """3 things I wish I knew before my first Amazon book 💡
+
+1️⃣ Publish 4 to 8 weeks before the season peaks
+2️⃣ The title on your cover must match KDP word for word
+3️⃣ Leave a clear 2 x 1.2 inch barcode space on the back cover
+
+The rest is in my guide, Make Books, Get Paid.
+
+📘 Follow @smartmoneyuk_ for more KDP tips
+📖 It's in my bio
+
+#ebook #book #sell #goals #dreams""")
+V[36] = ("Make Books, Get Paid (KDP guide)", G_URL, """Want to make a book on Amazon but don't know what to make? Try this tonight 💡
+
+1️⃣ Pick a season coming up in the next 2 months
+2️⃣ Type it into the Amazon search bar with "journal" or "planner" and read the suggestions
+3️⃣ Write down the 3 you'd love to make. That's your shortlist.
+
+My guide takes you from that shortlist to your first upload.
+
+📘 Follow @smartmoneyuk_ for more KDP tips
+📖 Make Books, Get Paid is in my bio
+
+#ebook #book #sell #goals #dreams""")
