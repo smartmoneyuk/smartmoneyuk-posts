@@ -1,0 +1,66 @@
+{
+ "title": "3 KDP *rejections*",
+ "cover_tag": "AMAZON KDP",
+ "cover_sub": "And exactly how I fixed them",
+ "cover_icon": "cross-mark",
+ "keywords": [
+  "rejected",
+  "word for word",
+  "barcode",
+  "edge",
+  "draft",
+  "resubmit"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "AMAZON KDP",
+   "lines": [
+    "Amazon *rejected*",
+    "my books"
+   ],
+   "icon": "cross-mark"
+  },
+  {
+   "at": "one my cover",
+   "type": "card",
+   "head": "Subtitle ≠ *listing*",
+   "tag": "REJECTION 1",
+   "sub": "Fix: match them word for word",
+   "icon": "books"
+  },
+  {
+   "at": "two there was",
+   "type": "card",
+   "head": "No *barcode* space",
+   "tag": "REJECTION 2",
+   "sub": "Fix: plain 2 x 1.2 in area, bottom right of the back cover",
+   "icon": "label"
+  },
+  {
+   "at": "three my text",
+   "type": "card",
+   "head": "Too near the *edge*",
+   "tag": "REJECTION 3",
+   "sub": "Fix: keep text 0.4 in from the trim",
+   "icon": "straight-ruler"
+  },
+  {
+   "at": "a rejection just",
+   "type": "card",
+   "head": "Back to *draft*",
+   "sub": "Fix the exact thing they list and resubmit",
+   "icon": "check-mark-button"
+  },
+  {
+   "at": "follow",
+   "type": "card",
+   "tag": "MY FULL GUIDE · IN MY BIO",
+   "head": "Make Books, *Get Paid*",
+   "footage": "broll/books/kdp-ebook.webm"
+  }
+ ],
+ "accent": "emerald",
+ "duration": 31.5
+}

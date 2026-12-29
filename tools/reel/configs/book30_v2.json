@@ -1,0 +1,77 @@
+{
+ "title": "My *pricing* mistake",
+ "cover_tag": "AMAZON KDP",
+ "cover_sub": "Hardcover pricing, real numbers",
+ "cover_icon": "light-bulb",
+ "keywords": [
+  "pricing mistake",
+  "hardcover",
+  "printing",
+  "three times",
+  "premium gifts",
+  "royalty column",
+  "results vary"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "AMAZON KDP",
+   "lines": [
+    "My pricing",
+    "*mistake*"
+   ],
+   "icon": "light-bulb"
+  },
+  {
+   "at": "i was going",
+   "type": "stat",
+   "prefix": "£",
+   "value": 16.99,
+   "dec": 2,
+   "label": "6x9 hardcover journal: my first price",
+   "tag": "PLAN A"
+  },
+  {
+   "at": "but printing",
+   "type": "stat",
+   "prefix": "£",
+   "value": 0.91,
+   "dec": 2,
+   "label": "My royalty, after £9.28 printing",
+   "tag": "AT £16.99"
+  },
+  {
+   "at": "at £19 99",
+   "type": "stat",
+   "prefix": "£",
+   "value": 2.71,
+   "dec": 2,
+   "label": "Royalty at £19.99: almost 3x more",
+   "tag": "AT £19.99"
+  },
+  {
+   "at": "price colour",
+   "type": "card",
+   "head": "Price like a *premium gift*",
+   "sub": "Always check the royalty column",
+   "icon": "wrapped-gift"
+  },
+  {
+   "at": "follow",
+   "type": "card",
+   "tag": "MY GUIDE · IN MY BIO",
+   "head": "Make Books, *Get Paid*",
+   "footage": "broll/books/kdp-ebook.webm"
+  },
+  {
+   "at": "results vary",
+   "type": "card",
+   "head": "Results *vary*",
+   "sub": "No income is guaranteed",
+   "icon": "balance-scale"
+  }
+ ],
+ "accent": "emerald",
+ "duration": 33.9
+}

@@ -13,7 +13,7 @@ SPOKEN = {'2002': 'two thousand and two', '2011': 'twenty eleven', '2022': 'twen
           '2026': 'twenty twenty six', '2027': 'twenty twenty seven', 'turn2us': 'turn to us',
           'entitledto': 'entitled to', 'ofgem': 'of gem', 'hmrc': 'h m r c', 'ns&i': 'n s and i',
           'nhs': 'n h s', 'isa': 'eye sa', 'ppc': 'p p c', 'uk': 'u k', 'gov': 'gov', '75': 'seventy five', 'esa': 'e s a', 'gp': 'g p',
-          'dwp': 'd w p',
+          'dwp': 'd w p', 'kdp': 'k d p', '2': 'two', '1': 'one', '4': 'four', '0': 'point', '18': 'eighteen', '30': 'thirty', '60': 'sixty', '80': 'eighty', '6': 'six', '9': 'nine', '99': 'ninety nine', '£14': 'fourteen', '£8': 'eight', '£3': 'three', '01': 'oh one', '£5': 'five', '98': 'ninety eight', '£16': 'sixteen', '£9': 'nine', '28': 'twenty eight', '91p': 'ninety one p', '£19': 'nineteen', '£2': 'two', '71': 'seventy one', '12': 'twelve', '14': 'fourteen', '22': 'twenty two',
           'mot': 'm o t', 'chilli': 'chili', '1991': 'nineteen ninety one', '2003': 'two thousand and three',
           'ghic': 'gick', '1257l': 'twelve fifty seven l', 'vinted': 'vin ted', 'ebay': 'e bay'}
 

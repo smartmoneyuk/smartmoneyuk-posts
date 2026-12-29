@@ -1,0 +1,68 @@
+{
+ "title": "Why my books look *different*",
+ "cover_tag": "AMAZON KDP",
+ "cover_sub": "3 design rules",
+ "cover_icon": "artist-palette",
+ "keywords": [
+  "competed",
+  "art style",
+  "no other book",
+  "thumbnail test",
+  "simplify"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "AMAZON KDP",
+   "lines": [
+    "Why my books",
+    "look *different*"
+   ],
+   "icon": "artist-palette"
+  },
+  {
+   "at": "so now every",
+   "type": "card",
+   "head": "Own *art style*",
+   "tag": "RULE 1",
+   "sub": "Photo, watercolour, collage or line art",
+   "icon": "artist-palette"
+  },
+  {
+   "at": "every book gets colours",
+   "type": "card",
+   "head": "*New* colours",
+   "tag": "RULE 2",
+   "sub": "And images no other book of mine uses",
+   "icon": "framed-picture"
+  },
+  {
+   "at": "then i do",
+   "type": "card",
+   "head": "*Thumbnail* test",
+   "tag": "RULE 3",
+   "sub": "Shrink the cover to 2 cm. Still readable?",
+   "icon": "mobile-phone"
+  },
+  {
+   "at": "my guide covers",
+   "type": "card",
+   "tag": "MY GUIDE",
+   "head": "Make Books, *Get Paid*",
+   "footage": "broll/books/kdp-ebook.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 26.5
+}

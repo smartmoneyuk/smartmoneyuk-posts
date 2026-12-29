@@ -1,0 +1,85 @@
+{
+ "title": "What I earn *per book*",
+ "cover_tag": "AMAZON KDP",
+ "cover_sub": "Real numbers, Amazon.co.uk",
+ "cover_icon": "coin",
+ "keywords": [
+  "per book",
+  "60 percent",
+  "printing",
+  "i keep",
+  "royalty column",
+  "results vary"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "AMAZON KDP",
+   "lines": [
+    "What I *earn*",
+    "per book"
+   ],
+   "icon": "coin"
+  },
+  {
+   "at": "one of my vision",
+   "type": "stat",
+   "prefix": "£",
+   "value": 14.99,
+   "dec": 2,
+   "label": "Price on Amazon.co.uk",
+   "tag": "THE PRICE"
+  },
+  {
+   "at": "kdp pays 60",
+   "type": "stat",
+   "prefix": "£",
+   "value": 8.99,
+   "dec": 2,
+   "label": "KDP pays 60% (most paperbacks)",
+   "tag": "KDP PAYS"
+  },
+  {
+   "at": "printing 80",
+   "type": "stat",
+   "prefix": "−£",
+   "value": 3.01,
+   "dec": 2,
+   "label": "Printing, 80 colour pages",
+   "tag": "MINUS PRINTING"
+  },
+  {
+   "at": "so i keep",
+   "type": "stat",
+   "prefix": "£",
+   "value": 5.98,
+   "dec": 2,
+   "label": "What I keep, per copy",
+   "tag": "I KEEP"
+  },
+  {
+   "at": "lower prices",
+   "type": "card",
+   "head": "Check the *royalty column*",
+   "sub": "Lower prices can get a lower rate",
+   "icon": "magnifying-glass-tilted-left"
+  },
+  {
+   "at": "follow",
+   "type": "card",
+   "tag": "MY GUIDE · IN MY BIO",
+   "head": "Make Books, *Get Paid*",
+   "footage": "broll/books/kdp-ebook.webm"
+  },
+  {
+   "at": "results vary",
+   "type": "card",
+   "head": "Results *vary*",
+   "sub": "No income is guaranteed",
+   "icon": "balance-scale"
+  }
+ ],
+ "accent": "gold",
+ "duration": 33.9
+}

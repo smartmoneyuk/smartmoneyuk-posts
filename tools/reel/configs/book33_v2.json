@@ -1,0 +1,76 @@
+{
+ "title": "How I make books *with AI*",
+ "cover_tag": "AMAZON KDP",
+ "cover_sub": "What it actually looks like",
+ "cover_icon": "robot",
+ "keywords": [
+  "with the help of ai",
+  "research",
+  "ai prompts",
+  "look different",
+  "check everything",
+  "results vary"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "AMAZON KDP",
+   "lines": [
+    "Books with *AI*",
+    "for real"
+   ],
+   "icon": "robot"
+  },
+  {
+   "at": "i research what",
+   "type": "card",
+   "head": "*Research* first",
+   "tag": "STEP 1",
+   "sub": "AI can't guess what people search for",
+   "icon": "magnifying-glass-tilted-left"
+  },
+  {
+   "at": "then i use",
+   "type": "card",
+   "head": "AI prompts + *my design*",
+   "tag": "STEP 2",
+   "sub": "Every book looks different",
+   "icon": "robot"
+  },
+  {
+   "at": "then i check",
+   "type": "card",
+   "head": "Check *everything*",
+   "tag": "STEP 3",
+   "sub": "Before I upload",
+   "icon": "check-mark-button"
+  },
+  {
+   "at": "my 18-page",
+   "type": "card",
+   "tag": "MY 18-PAGE GUIDE",
+   "head": "*AI prompts* + launch plan",
+   "footage": "broll/books/kdp-ebook.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  },
+  {
+   "at": "results vary",
+   "type": "card",
+   "head": "Results *vary*",
+   "sub": "No income is guaranteed",
+   "icon": "balance-scale"
+  }
+ ],
+ "accent": "gold",
+ "duration": 30.0
+}

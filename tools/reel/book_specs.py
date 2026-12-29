@@ -218,6 +218,80 @@ P[27] = dict(title="Timing beats *talent*", cover_tag="AMAZON KDP", cover_sub="W
     card("if you publish", "On the day? *Too late*", "hourglass-done"),
     book("my guide has", KD, "MY GUIDE", "*30-day* launch plan"), cta()])
 
+def stat(at, value, label, tag, prefix="£", icon=None):
+    d = {"at": at, "type": "stat", "prefix": prefix, "value": value, "dec": 2, "label": label, "tag": tag}
+    if icon: d["icon"] = icon
+    return d
+def vary(at="results vary"): return card(at, "Results *vary*", "balance-scale", "No income is guaranteed")
+G = "Make Books, *Get Paid*"
+P[28] = dict(title="3 KDP *rejections*", cover_tag="AMAZON KDP", cover_sub="And exactly how I fixed them", cover_icon="cross-mark",
+  keywords=["rejected", "word for word", "barcode", "edge", "draft", "resubmit"],
+  scenes=[hook("AMAZON KDP", ["Amazon *rejected*", "my books"], "cross-mark"),
+    card("one my cover", "Subtitle ≠ *listing*", "books", "Fix: match them word for word", "REJECTION 1"),
+    card("two there was", "No *barcode* space", "label", "Fix: plain 2 x 1.2 in area, bottom right of the back cover", "REJECTION 2"),
+    card("three my text", "Too near the *edge*", "straight-ruler", "Fix: keep text 0.4 in from the trim", "REJECTION 3"),
+    card("a rejection just", "Back to *draft*", "check-mark-button", "Fix the exact thing they list and resubmit"),
+    book("follow", KD, "MY FULL GUIDE · IN MY BIO", G)])
+P[29] = dict(title="What I earn *per book*", cover_tag="AMAZON KDP", cover_sub="Real numbers, Amazon.co.uk", cover_icon="coin",
+  keywords=["per book", "60 percent", "printing", "i keep", "royalty column", "results vary"],
+  scenes=[hook("AMAZON KDP", ["What I *earn*", "per book"], "coin"),
+    stat("one of my vision", 14.99, "Price on Amazon.co.uk", "THE PRICE"),
+    stat("kdp pays 60", 8.99, "KDP pays 60% (most paperbacks)", "KDP PAYS"),
+    stat("printing 80", 3.01, "Printing, 80 colour pages", "MINUS PRINTING", "−£"),
+    stat("so i keep", 5.98, "What I keep, per copy", "I KEEP"),
+    card("lower prices", "Check the *royalty column*", "magnifying-glass-tilted-left", "Lower prices can get a lower rate"),
+    book("follow", KD, "MY GUIDE · IN MY BIO", G), vary()])
+P[30] = dict(title="My *pricing* mistake", cover_tag="AMAZON KDP", cover_sub="Hardcover pricing, real numbers", cover_icon="light-bulb",
+  keywords=["pricing mistake", "hardcover", "printing", "three times", "premium gifts", "royalty column", "results vary"],
+  scenes=[hook("AMAZON KDP", ["My pricing", "*mistake*"], "light-bulb"),
+    stat("i was going", 16.99, "6x9 hardcover journal: my first price", "PLAN A"),
+    stat("but printing", 0.91, "My royalty, after £9.28 printing", "AT £16.99"),
+    stat("at £19 99", 2.71, "Royalty at £19.99: almost 3x more", "AT £19.99"),
+    card("price colour", "Price like a *premium gift*", "wrapped-gift", "Always check the royalty column"),
+    book("follow", KD, "MY GUIDE · IN MY BIO", G), vary()])
+P[31] = dict(title="Why my books look *different*", cover_tag="AMAZON KDP", cover_sub="3 design rules", cover_icon="artist-palette",
+  keywords=["competed", "art style", "no other book", "thumbnail test", "simplify"],
+  scenes=[hook("AMAZON KDP", ["Why my books", "look *different*"], "artist-palette"),
+    card("so now every", "Own *art style*", "artist-palette", "Photo, watercolour, collage or line art", "RULE 1"),
+    card("every book gets colours", "*New* colours", "framed-picture", "And images no other book of mine uses", "RULE 2"),
+    card("then i do", "*Thumbnail* test", "mobile-phone", "Shrink the cover to 2 cm. Still readable?", "RULE 3"),
+    book("my guide covers", KD, "MY GUIDE", G), cta()])
+P[32] = dict(title="My *pre-upload* checklist", cover_tag="AMAZON KDP", cover_sub="3 checks before every upload", cover_icon="clipboard",
+  keywords=["three things", "word for word", "barcode", "edge", "rejections"],
+  scenes=[hook("AMAZON KDP", ["My *pre-upload*", "checklist"], "clipboard"),
+    lst("one the title", "Before you *upload*", [("one the title", "Cover title = KDP title", "check-mark-button"),
+        ("two there's", "2 x 1.2 in barcode space", "check-mark-button"), ("three all text", "Text 0.4 in from the edge", "check-mark-button")]),
+    card("these three checks", "*Save* this", "pushpin", "These checks saved me from rejections"),
+    book("follow", KD, "MY FULL GUIDE · IN MY BIO", G)])
+P[33] = dict(title="How I make books *with AI*", cover_tag="AMAZON KDP", cover_sub="What it actually looks like", cover_icon="robot",
+  keywords=["with the help of ai", "research", "ai prompts", "look different", "check everything", "results vary"],
+  scenes=[hook("AMAZON KDP", ["Books with *AI*", "for real"], "robot"),
+    card("i research what", "*Research* first", "magnifying-glass-tilted-left", "AI can't guess what people search for", "STEP 1"),
+    card("then i use", "AI prompts + *my design*", "robot", "Every book looks different", "STEP 2"),
+    card("then i check", "Check *everything*", "check-mark-button", "Before I upload", "STEP 3"),
+    book("my 18-page", KD, "MY 18-PAGE GUIDE", "*AI prompts* + launch plan"), cta(), vary()])
+P[34] = dict(title="What's in *my guide*", cover_tag="MAKE BOOKS, GET PAID", cover_sub="How I make books on Amazon", cover_icon="books",
+  keywords=["one guide", "royalty numbers", "rejections", "launch plan", "ai prompts", "results vary"],
+  scenes=[hook("AMAZON KDP", ["How I make books", "*one guide*"], "books"),
+    lst("it has real", "Inside the *guide*", [("it has real", "Real royalty numbers", "pound-banknote"),
+        ("it has the", "My rejections + fixes", "check-mark-button"), ("it has a", "30-day launch plan", "spiral-calendar"),
+        ("copy-paste", "Copy-paste AI prompts", "robot")]),
+    book("it's 18", KD, "18 PAGES", G), cta(), vary()])
+P[35] = dict(title="3 things I *wish I knew*", cover_tag="AMAZON KDP", cover_sub="Before my first book", cover_icon="light-bulb",
+  keywords=["wish i knew", "four to eight weeks", "word for word", "barcode", "make books get paid"],
+  scenes=[hook("AMAZON KDP", ["*3 things* I wish", "I knew"], "light-bulb"),
+    card("one publish", "*4–8 weeks* early", "spiral-calendar", "Before the season peaks", "1"),
+    card("two the title", "Cover = *KDP title*", "books", "Word for word", "2"),
+    card("three leave", "*Barcode* space", "label", "A clear 2 x 1.2 in on the back cover", "3"),
+    book("the rest is", KD, "MY GUIDE", G), cta()])
+P[36] = dict(title="Your first *book idea*", cover_tag="AMAZON KDP", cover_sub="Find it in 5 minutes", cover_icon="light-bulb",
+  keywords=["try this tonight", "season", "search bar", "suggestions", "shortlist", "first upload"],
+  scenes=[hook("AMAZON KDP", ["Your first *book idea*", "in 5 minutes"], "light-bulb"),
+    card("pick a season", "Pick a *season*", "spiral-calendar", "Coming up in the next 2 months", "STEP 1"),
+    card("type it into", "Amazon *search bar*", "magnifying-glass-tilted-left", "Add \"journal\" or \"planner\", read the suggestions", "STEP 2"),
+    card("write down the", "Your *shortlist*", "memo", "The 3 you'd love to make", "STEP 3"),
+    book("my guide takes", KD, "MY GUIDE", "To your *first upload*"), cta()])
+
 if __name__ == '__main__':
     n, dur = int(sys.argv[1]), float(sys.argv[2])
     cfg = dict(P[n]); cfg['accent'] = 'gold' if n % 2 else 'emerald'; cfg['duration'] = dur

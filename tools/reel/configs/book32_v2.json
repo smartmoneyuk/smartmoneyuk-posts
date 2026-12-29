@@ -1,0 +1,63 @@
+{
+ "title": "My *pre-upload* checklist",
+ "cover_tag": "AMAZON KDP",
+ "cover_sub": "3 checks before every upload",
+ "cover_icon": "clipboard",
+ "keywords": [
+  "three things",
+  "word for word",
+  "barcode",
+  "edge",
+  "rejections"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "AMAZON KDP",
+   "lines": [
+    "My *pre-upload*",
+    "checklist"
+   ],
+   "icon": "clipboard"
+  },
+  {
+   "at": "one the title",
+   "type": "list",
+   "head": "Before you *upload*",
+   "items": [
+    {
+     "at": "one the title",
+     "text": "Cover title = KDP title",
+     "icon": "check-mark-button"
+    },
+    {
+     "at": "two there's",
+     "text": "2 x 1.2 in barcode space",
+     "icon": "check-mark-button"
+    },
+    {
+     "at": "three all text",
+     "text": "Text 0.4 in from the edge",
+     "icon": "check-mark-button"
+    }
+   ]
+  },
+  {
+   "at": "these three checks",
+   "type": "card",
+   "head": "*Save* this",
+   "sub": "These checks saved me from rejections",
+   "icon": "pushpin"
+  },
+  {
+   "at": "follow",
+   "type": "card",
+   "tag": "MY FULL GUIDE · IN MY BIO",
+   "head": "Make Books, *Get Paid*",
+   "footage": "broll/books/kdp-ebook.webm"
+  }
+ ],
+ "accent": "emerald",
+ "duration": 30.0
+}

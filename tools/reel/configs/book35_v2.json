@@ -1,0 +1,68 @@
+{
+ "title": "3 things I *wish I knew*",
+ "cover_tag": "AMAZON KDP",
+ "cover_sub": "Before my first book",
+ "cover_icon": "light-bulb",
+ "keywords": [
+  "wish i knew",
+  "four to eight weeks",
+  "word for word",
+  "barcode",
+  "make books get paid"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "AMAZON KDP",
+   "lines": [
+    "*3* *things* I wish",
+    "I knew"
+   ],
+   "icon": "light-bulb"
+  },
+  {
+   "at": "one publish",
+   "type": "card",
+   "head": "*4–8 weeks* early",
+   "tag": "1",
+   "sub": "Before the season peaks",
+   "icon": "spiral-calendar"
+  },
+  {
+   "at": "two the title",
+   "type": "card",
+   "head": "Cover = *KDP title*",
+   "tag": "2",
+   "sub": "Word for word",
+   "icon": "books"
+  },
+  {
+   "at": "three leave",
+   "type": "card",
+   "head": "*Barcode* space",
+   "tag": "3",
+   "sub": "A clear 2 x 1.2 in on the back cover",
+   "icon": "label"
+  },
+  {
+   "at": "the rest is",
+   "type": "card",
+   "tag": "MY GUIDE",
+   "head": "Make Books, *Get Paid*",
+   "footage": "broll/books/kdp-ebook.webm"
+  },
+  {
+   "at": "follow",
+   "type": "cta",
+   "head": "Want *more*?",
+   "items": [
+    "Save this",
+    "Follow @smartmoneyuk_",
+    "It's in my bio"
+   ]
+  }
+ ],
+ "accent": "gold",
+ "duration": 30.0
+}
