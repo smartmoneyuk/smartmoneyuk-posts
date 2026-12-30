@@ -25,7 +25,7 @@ Books = exactly 5, the best fit for that book, ONLY from her words: book, ebook,
 | Sat 26 Dec | books | 2027 vision board in one evening: 5 steps + Vision Board 2027, Manifest 2027, Students | posted 18129568216929682 |
 | Mon 28 Dec | money | January money reset: a 6-step checklist (direct debits, subscriptions, meter reading, bank interest, council tax, budget) | posted 18487370524137573 |
 | Tue 29 Dec | books | How I publish a book on Amazon KDP in 6 steps (pick, design, build, check, upload, promote) + the guide | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
-| Wed 30 Dec | money | Free things your UK library card gets you (ebooks/audiobooks, computers, wifi, events; varies by council) | |
+| Wed 30 Dec | money | Free things your UK library card gets you (ebooks/audiobooks, computers, wifi, events; varies by council) | posted 18179257135500160 |
 | Thu 31 Dec | books | New Year's Eve rituals: a letter to your future self + monthly affirmations (Letters to My Future Self, The Year of Becoming) | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
 | Fri 1 Jan | money | New year benefits check: the free calculators gov.uk points to (Turn2us, Entitledto, Policy in Practice) and what they need | |
 | Sat 2 Jan | books | No-spend January: how to run your first no-spend week (No-Spend Challenge Journal 2027) | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
