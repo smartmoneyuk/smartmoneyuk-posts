@@ -1,0 +1,23 @@
+{
+ "title": "Up to *£1,000 a year*",
+ "cover_tag": "LIFETIME ISA",
+ "cover_sub": "The 25% government bonus for your first home",
+ "cover_icon": "house-with-garden",
+ "accent": "emerald",
+ "duration": 32.4,
+ "keywords": ["first home", "a thousand pounds a year", "lifetime isa", "eighteen", "thirty-nine", "four thousand pounds", "twenty-five percent bonus", "four hundred and fifty thousand pounds", "sixty", "anything else", "twenty-five percent charge", "less than you put in", "happy new year", "smart money uk"],
+ "scenes": [
+  {"at": 0, "type": "hook", "tag": "FIRST HOME IN 2027?", "lines": ["Get up to", "*£1,000*", "a *year*"], "icon": "house-with-garden"},
+  {"at": "it's called a", "type": "eligibility", "head": "A *Lifetime ISA*", "chips": [
+    {"text": "Open at *18 to 39*", "kind": "eligible", "at": "you can open"},
+    {"text": "Must be *UK resident*", "kind": "eligible", "at": "eighteen"}], "note": "Pay in until 50 (gov.uk)"},
+  {"at": "save up to", "type": "compare", "tag": "EVERY TAX YEAR", "head": "*25%* government bonus", "left": {"label": "You save", "value": "£4,000", "note": "max a year"}, "right": {"label": "Bonus", "value": "+£1,000", "note": "max a year"}, "at_right": "twenty-five percent bonus"},
+  {"at": "use it for", "type": "list", "tag": "WITHDRAW WITH NO CHARGE", "head": "Use it *for*", "items": [
+    {"at": "first home", "text": "First home up to £450k", "icon": "house"},
+    {"at": "four hundred", "text": "Over £450k: 20% charge", "icon": "warning"},
+    {"at": "after you turn", "text": "Or at age 60+", "icon": "hourglass-not-done"}]},
+  {"at": "but take it", "type": "stat", "tag": "ANY OTHER WITHDRAWAL", "value": 25, "suffix": "%", "label": "Charge if you take it out for *anything else* before 60", "icon": "warning", "count_secs": 1.0},
+  {"at": "so you can", "type": "source", "tag": "CHECK THE RULES", "head": "You could get back *less*", "sources": ["gov.uk"], "note": "Buying needs a mortgage, 12+ months after your first payment"},
+  {"at": "save this and", "type": "cta", "head": "Happy *New Year!*", "items": ["Save this", "Share with a first-time buyer", "Follow @smartmoneyuk_"]}
+ ]
+}
