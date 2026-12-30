@@ -1,0 +1,26 @@
+{
+ "kind": "money",
+ "slides": [
+  {"type": "cover", "tag": "FREE STUFF UK", "title": "Your *library card* is a free money saver", "sub": "What UK libraries give you for £0", "icon": "books"},
+  {"type": "stat", "tag": "THE BASICS", "prefix": "£", "value": "0", "label": "To *join* and *borrow books*",
+   "note": "In England, councils must lend books free to people who live, work or study in their area. In Northern Ireland, joining is free and open to everyone.",
+   "source": "gov.uk + nidirect.gov.uk"},
+  {"type": "list", "tag": "ON YOUR PHONE", "head": "Read and listen *free*", "items": [
+    {"t": "*Ebooks* and *audiobooks*", "s": "Through apps like Libby or BorrowBox", "icon": "headphone"},
+    {"t": "*Magazines* and *newspapers*", "s": "Many libraries use apps like PressReader", "icon": "newspaper"},
+    {"t": "Log in with your *card number + PIN*", "s": "E-loans end by themselves, so no late returns", "icon": "mobile-phone"}
+   ], "source": "Kent County Council + nidirect.gov.uk"},
+  {"type": "chips", "tag": "WHO GETS WHAT", "head": "Free for you, or *depends?*", "chips": [
+    {"text": "Borrowing *books* locally", "kind": "everyone"},
+    {"text": "Ebook and audiobook *apps*", "kind": "depends"},
+    {"text": "*Computers* and *wifi*", "kind": "depends"},
+    {"text": "Courses and *events*", "kind": "depends"}
+   ], "note": "Varies by council. Extras like printing can cost.", "source": "gov.uk"},
+  {"type": "steps", "tag": "GET STARTED", "head": "Join in *3 steps*", "items": [
+    {"t": "Find your *local library*", "s": "Use gov.uk/join-library"},
+    {"t": "Join *online* or in branch", "s": "Free. Some councils ask for proof of address"},
+    {"t": "Download your library's *app*", "s": "Sign in with your card number and PIN"}
+   ], "source": "gov.uk"},
+  {"type": "cta", "head": "Read more, *spend less*", "items": ["Save this for later", "Share it with a book lover", "Follow for more UK money tips"], "link": "linktr.ee/smartmoneyuk_"}
+ ]
+}
