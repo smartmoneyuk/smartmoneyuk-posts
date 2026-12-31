@@ -1,0 +1,125 @@
+{
+ "title": "Is your family *missing out?*",
+ "cover_tag": "PENSION CREDIT",
+ "cover_sub": "Tops up weekly income for people over State Pension age",
+ "cover_icon": "older-person",
+ "accent": "gold",
+ "duration": 32.5,
+ "keywords": [
+  "state pension age",
+  "pension credit",
+  "two hundred and thirty-eight pounds",
+  "single",
+  "three hundred and sixty-three pounds twenty-five",
+  "couple",
+  "cold weather payments",
+  "free tv licence",
+  "seventy-five",
+  "three months",
+  "don't wait",
+  "gov uk",
+  "happy new year",
+  "smart money uk"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "PARENT OR GRANDPARENT?",
+   "lines": [
+    "Missing out on",
+    "*Pension*",
+    "*Credit?*"
+   ],
+   "icon": "older-person"
+  },
+  {
+   "at": "they could be",
+   "type": "eligibility",
+   "head": "Who can *get* it?",
+   "chips": [
+    {
+     "text": "Over *State Pension age*",
+     "kind": "eligible"
+    },
+    {
+     "text": "Income below the *top-up level*",
+     "kind": "depends",
+     "at": "pension credit"
+    }
+   ],
+   "note": "Couples: both need to be over State Pension age, or one gets Housing Benefit for people over it"
+  },
+  {
+   "at": "it tops up",
+   "type": "compare",
+   "tag": "TOPS UP INCOME TO, PER WEEK",
+   "head": "Your *weekly* top-up level",
+   "left": {
+    "label": "Single",
+    "value": "£238",
+    "note": "a week"
+   },
+   "right": {
+    "label": "Couple",
+    "value": "£363.25",
+    "note": "a week"
+   },
+   "at_right": "three hundred"
+  },
+  {
+   "at": "getting it can",
+   "type": "list",
+   "tag": "IT CAN UNLOCK",
+   "head": "*More help* too",
+   "items": [
+    {
+     "at": "cold weather",
+     "text": "Cold Weather Payments",
+     "icon": "snowflake"
+    },
+    {
+     "at": "free tv",
+     "text": "Free TV licence at 75+",
+     "icon": "television"
+    },
+    {
+     "at": "seventy-five",
+     "text": "Help with rent & council tax",
+     "icon": "house"
+    }
+   ]
+  },
+  {
+   "at": "a claim can",
+   "type": "stat",
+   "tag": "DON'T WAIT",
+   "value": 3,
+   "suffix": "",
+   "label": "*Months*: the most a claim can be backdated",
+   "icon": "spiral-calendar",
+   "count_secs": 0.8
+  },
+  {
+   "at": "search pension credit",
+   "type": "source",
+   "tag": "CHECK AND APPLY",
+   "head": "Search *Pension Credit*",
+   "sources": [
+    "gov.uk",
+    "nidirect.gov.uk"
+   ],
+   "note": "England, Scotland, Wales: gov.uk. Northern Ireland: nidirect."
+  },
+  {
+   "at": "send this to",
+   "type": "cta",
+   "head": "Happy *New Year!*",
+   "items": [
+    "Send this to someone who should check",
+    "Save for later",
+    "Follow @smartmoneyuk_"
+   ]
+  }
+ ]
+}
