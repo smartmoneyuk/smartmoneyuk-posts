@@ -27,7 +27,7 @@ Books = exactly 5, the best fit for that book, ONLY from her words: book, ebook,
 | Tue 29 Dec | books | How I publish a book on Amazon KDP in 6 steps (pick, design, build, check, upload, promote) + the guide | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
 | Wed 30 Dec | money | Free things your UK library card gets you (ebooks/audiobooks, computers, wifi, events; varies by council) | posted 18179257135500160 |
 | Thu 31 Dec | books | New Year's Eve rituals: a letter to your future self + monthly affirmations (Letters to My Future Self, The Year of Becoming) | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
-| Fri 1 Jan | money | New year benefits check: the free calculators gov.uk points to (Turn2us, Entitledto, Policy in Practice) and what they need | |
+| Fri 1 Jan | money | New year benefits check: the free calculators gov.uk points to (Turn2us, Entitledto, Policy in Practice) and what they need | posted 18108174158359512 |
 | Sat 2 Jan | books | No-spend January: how to run your first no-spend week (No-Spend Challenge Journal 2027) | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
 | Mon 4 Jan | money | Energy bills Jan to Mar 2027: what the Ofgem price cap means + 5 checks | |
 | Tue 5 Jan | books | KDP royalties explained with real numbers (paperback vs hardcover, the 369 pricing lesson) + the guide | cancelled (owner 28 Dec: no book carousels; idea moved to book videos) |
