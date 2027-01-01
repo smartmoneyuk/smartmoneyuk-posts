@@ -1,0 +1,95 @@
+{
+ "title": "New baby? *Claim this fast*",
+ "cover_tag": "CHILD BENEFIT",
+ "cover_sub": "It only goes back 3 months, so don't wait",
+ "cover_icon": "baby",
+ "accent": "emerald",
+ "duration": 38.4,
+ "keywords": [
+  "child benefit",
+  "three months",
+  "twenty-seven pounds five",
+  "first child",
+  "seventeen pounds ninety",
+  "hmrc app",
+  "gov uk",
+  "forty-eight hours",
+  "sixty thousand pounds",
+  "tax charge",
+  "opt out",
+  "national insurance credits",
+  "state pension",
+  "smart money uk"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "NEW BABY OR EXPECTING?",
+   "lines": ["Claim", "*Child* *Benefit*", "*fast*"],
+   "icon": "baby"
+  },
+  {
+   "at": "it only goes",
+   "type": "stat",
+   "tag": "DON'T WAIT",
+   "value": 3,
+   "suffix": "",
+   "label": "*Months*: the most a claim can be backdated",
+   "icon": "hourglass-not-done",
+   "count_secs": 0.8
+  },
+  {
+   "at": "it's twenty-seven",
+   "type": "compare",
+   "tag": "CHILD BENEFIT, PER WEEK",
+   "head": "How much you *get*",
+   "left": {"label": "First child", "value": "£27.05", "note": "a week"},
+   "right": {"label": "Each extra child", "value": "£17.90", "note": "a week"},
+   "at_right": "seventeen pounds"
+  },
+  {
+   "at": "you can claim",
+   "type": "source",
+   "tag": "HOW TO CLAIM",
+   "head": "Claim in the *HMRC app*",
+   "sources": ["HMRC app", "gov.uk"],
+   "note": "Free to claim. You can also claim by post or phone"
+  },
+  {
+   "at": "from forty-eight",
+   "type": "timeline",
+   "tag": "WHEN YOU CAN CLAIM",
+   "head": "Claim *soon* after the birth",
+   "items": [
+    {"at": "from forty-eight", "date": "Day 1", "text": "Register the birth"},
+    {"at": "register the birth", "date": "+48 hours", "text": "You can claim Child Benefit", "accent": true}
+   ]
+  },
+  {
+   "at": "if you or",
+   "type": "eligibility",
+   "head": "Earn over *£60,000?*",
+   "chips": [
+    {"text": "Over *£60k*: may pay a *tax charge*", "kind": "depends"},
+    {"text": "You can *still claim* and opt out", "kind": "eligible", "at": "but you can"}
+   ],
+   "note": "The charge is based on the higher earner's income. At £80,000+ it equals all the Child Benefit"
+  },
+  {
+   "at": "that way a",
+   "type": "card",
+   "tag": "WHY CLAIM ANYWAY",
+   "head": "Keep your *NI credits*",
+   "sub": "Counts towards the State Pension for a parent who isn't working",
+   "icon": "shield",
+   "side": ["older-person", "calendar"]
+  },
+  {
+   "at": "share this with",
+   "type": "cta",
+   "head": "Know a *new parent?*",
+   "items": ["Share this with them", "Save for later", "Follow @smartmoneyuk_"]
+  }
+ ]
+}
