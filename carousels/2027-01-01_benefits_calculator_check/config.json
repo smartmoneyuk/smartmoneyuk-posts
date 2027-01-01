@@ -1,0 +1,30 @@
+{
+ "kind": "money",
+ "slides": [
+  {"type": "cover", "tag": "NEW YEAR MONEY CHECK", "title": "Are you missing out on *benefits?*", "sub": "A free, anonymous check to start 2027", "icon": "magnifying-glass-tilted-left"},
+  {"type": "list", "tag": "THE FREE TOOLS", "head": "3 calculators *gov.uk* links to", "items": [
+    {"t": "*Turn2us* benefits calculator", "icon": "abacus"},
+    {"t": "*entitledto* benefits calculator", "icon": "abacus"},
+    {"t": "*Policy in Practice* better off calculator", "icon": "abacus"}
+   ], "source": "gov.uk/benefits-calculators"},
+  {"type": "list", "tag": "WHAT THEY SHOW", "head": "Independent, *free* and *anonymous*", "items": [
+    {"t": "The *benefits* you could get", "s": "Incl. Universal Credit, Council Tax Reduction, Carer's Allowance", "icon": "check-mark-button"},
+    {"t": "*How much* you could be paid", "icon": "coin"},
+    {"t": "What changes if you *start work*", "s": "Or increase your hours", "icon": "briefcase"},
+    {"t": "What changes if *life changes*", "s": "Like having a child or moving in with a partner", "icon": "house"}
+   ], "source": "gov.uk/benefits-calculators"},
+  {"type": "list", "tag": "HAVE THIS READY", "head": "What you'll *need*", "items": [
+    {"t": "Your *savings*", "icon": "pound-banknote"},
+    {"t": "*Income*, incl. your partner's", "s": "Payslips, for example", "icon": "receipt"},
+    {"t": "Benefits and *pensions* you get now", "s": "Including anyone living with you", "icon": "page-facing-up"},
+    {"t": "*Outgoings*", "s": "Rent, mortgage, childcare", "icon": "house"},
+    {"t": "Your *Council Tax* bill", "icon": "memo"}
+   ], "source": "gov.uk/benefits-calculators"},
+  {"type": "chips", "tag": "WHO IT'S FOR", "head": "Free to check, *not* free money", "chips": [
+    {"text": "Using the calculators: *18 and over*", "kind": "everyone"},
+    {"text": "Any benefits it finds", "kind": "eligible"},
+    {"text": "Students, prisoners, care home residents, people on strike or abroad", "kind": "depends"}
+   ], "note": "Results may not be accurate for the last group, or if you're not a British or Irish citizen. It's an estimate, not a claim.", "source": "gov.uk/benefits-calculators"},
+  {"type": "cta", "head": "Check *before* you assume", "items": ["Save this for later", "Share it with someone who's struggling", "Follow for more UK money tips"], "link": "linktr.ee/smartmoneyuk_"}
+ ]
+}
