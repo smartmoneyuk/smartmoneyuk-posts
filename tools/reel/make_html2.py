@@ -66,9 +66,24 @@ for sc in cfg['scenes']:
     for c in sc.get('chips', []):
         if c.get('at'): c['t'] = when(c['at']) - 0.05
 
+# caption_fix: [{"from": "spoken phrase", "to": "£4.65"}] shows the corrected text in the captions (every
+# occurrence, highlighted) when the recording says something now outdated. Scene timing above uses the spoken words.
+fixed = []
+for f in cfg.get('caption_fix', []):
+    toks = [norm(x) for x in f['from'].split()]; n = len(toks); i = 0; out_w = []
+    Wc = [norm(w['w']) for w in words]
+    while i < len(words):
+        if Wc[i:i + n] == toks:
+            out_w.append({'w': f['to'] + (words[i + n - 1]['w'][-1] if words[i + n - 1]['w'][-1:] in '.,?!:;' else ''),
+                          's': words[i]['s'], 'e': words[i + n - 1]['e'], 'fix': True}); i += n
+        else:
+            out_w.append(words[i]); i += 1
+    words = out_w
+W = [norm(w['w']) for w in words]
+
 # caption chunks (2-3 words, break on punctuation/pauses) with keyword marking
 kw = [[norm(x) for x in k.split()] for k in cfg.get('keywords', [])]
-mark = [False] * len(words)
+mark = [bool(w.get('fix')) for w in words]
 for k in kw:
     for i in range(len(W) - len(k) + 1):
         if W[i:i + len(k)] == k:

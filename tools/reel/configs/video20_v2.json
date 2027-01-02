@@ -1,0 +1,100 @@
+{
+ "title": "Money for *milk, fruit & veg*",
+ "cover_tag": "HEALTHY START",
+ "cover_sub": "Pregnant or a child under 4? Check if you qualify",
+ "cover_icon": "baby-bottle",
+ "accent": "emerald",
+ "duration": 42.7,
+ "caption_fix": [
+  {"from": "four pounds twenty-five", "to": "£4.65"},
+  {"from": "eight pounds fifty", "to": "£9.30"}
+ ],
+ "keywords": [
+  "healthy start",
+  "ten weeks",
+  "under four",
+  "certain benefits",
+  "every four weeks",
+  "infant formula",
+  "pulses",
+  "free vitamins",
+  "best start foods",
+  "parent-to-be",
+  "smart money uk"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "type": "hook",
+   "tag": "PREGNANT OR CHILD UNDER 4?",
+   "lines": ["Money", "for *milk,*", "*fruit* & *veg*"],
+   "icon": "baby-bottle"
+  },
+  {
+   "at": "it's called healthy",
+   "type": "eligibility",
+   "head": "*Healthy Start:* who gets it?",
+   "chips": [
+    {"text": "*10+ weeks* pregnant or a child *under 4*", "kind": "eligible", "at": "more than ten"},
+    {"text": "And you get *certain benefits*", "kind": "depends", "at": "certain benefits"}
+   ],
+   "note": "e.g. Universal Credit with take-home pay of £408 a month or less. Pregnant and under 18? You can qualify without benefits"
+  },
+  {
+   "at": "you get a card",
+   "type": "stat",
+   "tag": "PREPAID CARD",
+   "value": 4,
+   "suffix": "",
+   "label": "Money added every *4 weeks*",
+   "icon": "credit-card",
+   "count_secs": 0.8
+  },
+  {
+   "at": "it's four pounds",
+   "type": "list",
+   "tag": "NEW RATES FROM APRIL 2026",
+   "head": "How much, *per week*",
+   "items": [
+    {"at": "it's four pounds", "text": "Pregnancy: *£4.65*", "icon": "pregnant-woman"},
+    {"at": "eight pounds", "text": "Baby under 1: *£9.30*", "icon": "baby"},
+    {"at": "and four pounds", "text": "Age 1 to 4: *£4.65*", "icon": "baby-bottle"}
+   ]
+  },
+  {
+   "at": "you can spend",
+   "type": "list",
+   "tag": "WHAT IT BUYS",
+   "head": "Spend it *on*",
+   "items": [
+    {"at": "milk infant", "text": "Milk & *infant formula*", "icon": "glass-of-milk"},
+    {"at": "fruit veg", "text": "Fruit & veg", "icon": "red-apple"},
+    {"at": "pulses", "text": "Pulses", "icon": "beans"},
+    {"at": "free vitamins", "text": "*Free* vitamins too", "icon": "pill"}
+   ]
+  },
+  {
+   "at": "in scotland",
+   "type": "card",
+   "tag": "LIVE IN SCOTLAND?",
+   "head": "*Best Start Foods*",
+   "sub": "Scotland has its own scheme instead",
+   "icon": "shopping-cart",
+   "side": ["carrot", "leafy-green"]
+  },
+  {
+   "at": "search healthy start",
+   "type": "source",
+   "tag": "CHECK AND APPLY",
+   "head": "Search *Healthy Start*",
+   "sources": ["healthystart.nhs.uk", "mygov.scot"],
+   "note": "England, Wales & NI: healthystart.nhs.uk. Scotland: mygov.scot"
+  },
+  {
+   "at": "share this with",
+   "type": "cta",
+   "head": "Know a *parent-to-be?*",
+   "items": ["Share this with them", "Save for later", "Follow @smartmoneyuk_"]
+  }
+ ]
+}

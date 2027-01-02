@@ -26,3 +26,5 @@ your seventy-fifth birthday" (checked 21 Dec by segment alignment). Video 18 say
 Known rough alignment lines: V16 (3-4, hand-timed from sub-segment alignment in video16_words.json), V40 (5-6), V42 (5), V44 (1-2), V46 (2-4), V48 (4, 6).
 Video 12 says "or on a low income" (true for Scotland only), so its on-screen eligibility scene shows the England & Wales rules.
 Book34: full alignment squashed lines 3-5; aligned line by line with cuts at 3.6, 7.65, 10.8, 13.9, 17.0s (lines 1 and 6 from the full pass).
+Video 20 (Healthy Start) recording says the old rates (£4.25 / £8.50 / £4.25). Rates rose on 6 April 2026 to £4.65 / £9.30 / £4.65,
+so video20_v2.json uses the new "caption_fix" option (make_html2.py) to show the current amounts in the captions, and the rates scene is tagged "NEW RATES FROM APRIL 2026".
